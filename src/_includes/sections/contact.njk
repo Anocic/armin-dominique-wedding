@@ -1,0 +1,28 @@
+{%- set t = lang.t -%}
+{%- macro contactCard(c, isMine, t, languages) -%}
+<li class="card contact-card{% if isMine %} contact-card--mine{% endif %}">
+  <h3>{% if c.name %}{{ c.name }}{% else %}{{ t.contact.nameTodo | md | safe }}{% endif %}</h3>
+  <p class="contact-card__role">{{ t.contact.roles[c.role] | md | safe }}</p>
+  <p class="contact-card__langs"><span class="sr-only">{{ t.contact.languagesLabel }}: </span>{{ c.langs | langNames(languages) }}</p>
+  {%- if c.name %}
+  <p class="contact-card__channel"><span class="icon" aria-hidden="true">{% include "icons/chat.svg" %}</span>{{ t.contact.channel }}</p>
+  {%- endif %}
+</li>
+{%- endmacro -%}
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">{{ t.contact.eyebrow }}</p>
+      <h2 class="section-title" id="contact-title">{{ t.contact.title }}</h2>
+      <p class="section-intro">{{ t.contact.intro | md | safe }}</p>
+    </header>
+
+    {#- Contacts for the current language first. -#}
+    <ul class="cards cards--4 contact-list" role="list">
+      {%- for c in site.contacts %}{% if lang.code in c.langs %}{{ contactCard(c, true, t, languages) }}{% endif %}{% endfor %}
+      {%- for c in site.contacts %}{% if not (lang.code in c.langs) %}{{ contactCard(c, false, t, languages) }}{% endif %}{% endfor %}
+    </ul>
+
+    <p class="note">{{ t.contact.emailNote | md | safe }}</p>
+  </div>
+</section>

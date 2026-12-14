@@ -1,0 +1,19 @@
+{%- set t = lang.t -%}
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap wrap--narrow">
+    <header class="section-head">
+      <p class="eyebrow">{{ t.faq.eyebrow }}</p>
+      <h2 class="section-title" id="faq-title">{{ t.faq.title }}</h2>
+    </header>
+
+    <div class="faq-list">
+      {%- for id in site.faqOrder %}
+      {%- set item = t.faq.items[id] %}
+      <details class="faq-item" id="faq-{{ id }}">
+        <summary><span>{{ item.q }}</span><span class="faq-item__chevron" aria-hidden="true"></span></summary>
+        <div class="faq-item__answer">{{ item.a | mdBlock | safe }}</div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
