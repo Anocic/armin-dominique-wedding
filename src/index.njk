@@ -1,0 +1,54 @@
+---
+permalink: /
+---
+{#- Root page: sends visitors to their saved language, else their browser language, else English. -#}
+{%- set base = site.origin + site.pathPrefix -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ site.couple }}</title>
+  <meta name="theme-color" content="#EDE8DA">
+  {%- for l in languages %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ base }}{{ l.code }}/">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ base }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.couple }} · 14–16.05.2027">
+  <meta property="og:url" content="{{ base }}">
+  <meta property="og:image" content="{% ogImage site.heroPhoto %}">
+  <script>
+    (function () {
+      var supported = [{% for l in languages %}"{{ l.code }}"{% if not loop.last %}, {% endif %}{% endfor %}];
+      // Serbian/Montenegrin/Serbo-Croatian browsers get the Bosnian version.
+      var aliases = { sr: "bs", sh: "bs", cnr: "bs" };
+      var pick = null;
+      try { pick = localStorage.getItem("lang"); } catch (e) {}
+      if (supported.indexOf(pick) === -1) {
+        pick = null;
+        var prefs = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < prefs.length && !pick; i++) {
+          var code = String(prefs[i]).toLowerCase().split("-")[0];
+          code = aliases[code] || code;
+          if (supported.indexOf(code) !== -1) pick = code;
+        }
+      }
+      location.replace((pick || "en") + "/" + location.hash);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=en/"></noscript>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <main class="root-choose">
+    <p class="names">{{ site.couple }}</p>
+    <ul>
+      {%- for l in languages %}
+      <li><a class="btn btn--ghost" href="/{{ l.code }}/" lang="{{ l.code }}" hreflang="{{ l.code }}">{{ l.t.langName }}</a></li>
+      {%- endfor %}
+    </ul>
+  </main>
+</body>
+</html>

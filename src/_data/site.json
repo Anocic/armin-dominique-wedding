@@ -1,0 +1,66 @@
+{
+  "_note": "Language-neutral data only (names, dates, addresses, links, times). All translatable text lives in /i18n/*.json.",
+  "origin": "https://anocic.github.io",
+  "pathPrefix": "/armin-dominique-wedding/",
+  "couple": "Dominique & Armin",
+  "monogram": "D & A",
+  "mainDate": "2027-05-15",
+  "timezoneOffset": "+02:00",
+  "heroPhoto": "assets/photos/bazen.jpg",
+
+  "_sections": "Sections shown in the menu, in page order. Add a section here once it exists.",
+  "sections": ["program"],
+
+  "locations": {
+    "grandma": {
+      "address": "Goričani 24, 31222 Satnica",
+      "maps": "https://maps.app.goo.gl/RvnB9X5BL6zZhq7t9"
+    },
+    "venue": {
+      "name": "Drvena Bajka",
+      "address": "Vinogradska 6G, 31327 Bilje",
+      "maps": "https://maps.app.goo.gl/qRKgVgmo61PxAc9e9",
+      "website": "https://www.drvenabajka.hr/hr/"
+    }
+  },
+
+  "program": [
+    {
+      "id": "day1",
+      "date": "2027-05-14",
+      "icon": "cheers",
+      "location": "grandma",
+      "items": [
+        { "key": "welcome", "time": "" },
+        { "key": "drinks", "time": "" }
+      ]
+    },
+    {
+      "id": "day2",
+      "date": "2027-05-15",
+      "icon": "rings",
+      "location": "venue",
+      "highlight": true,
+      "items": [
+        { "key": "welcome", "time": "" },
+        { "key": "ceremony", "time": "" },
+        { "key": "drinks", "time": "" },
+        { "key": "dinner", "time": "" },
+        { "key": "activities", "time": "" },
+        { "key": "party", "time": "" },
+        { "key": "end", "time": "" }
+      ]
+    },
+    {
+      "id": "day3",
+      "date": "2027-05-16",
+      "icon": "pool",
+      "location": "venue",
+      "items": [
+        { "key": "breakfast", "time": "" },
+        { "key": "bbq", "time": "" },
+        { "key": "pool", "time": "" }
+      ]
+    }
+  ]
+}

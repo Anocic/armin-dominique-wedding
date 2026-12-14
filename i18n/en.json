@@ -1,14 +1,95 @@
 {
-  "_note": "Taal: en. Laat de AI vullen; laat een moedertaalspreker controleren.",
-  "meta": { "title": "", "description": "" },
-  "nav": { "story": "", "program": "", "location": "", "travel": "", "rsvp": "", "faq": "", "contact": "" },
-  "hero": { "title": "", "subtitle": "", "dates": "", "countdown": "" },
-  "story": { "title": "", "body": "" },
-  "program": { "title": "", "day1": "", "day2": "", "day3": "" },
-  "location": { "title": "", "body": "" },
-  "travel": { "title": "", "body": "" },
-  "rsvp": { "title": "", "deadline": "", "submit": "" },
-  "faq": { "title": "", "items": [] },
-  "contact": { "title": "", "body": "" },
-  "footer": { "text": "" }
+  "_note": "Language: en. Translated from nl.json. Missing keys in other languages fall back to this file.",
+  "langName": "English",
+  "locale": "en-GB",
+  "ogLocale": "en_GB",
+  "country": "Croatia",
+
+  "meta": {
+    "title": "Dominique & Armin · 14–16 May 2027",
+    "description": "Everything about our wedding party near Osijek, Croatia: programme, location, travel and RSVP."
+  },
+
+  "a11y": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "nav": "Main menu",
+    "languages": "Choose your language",
+    "external": "opens in a new tab"
+  },
+
+  "nav": {
+    "program": "Programme"
+  },
+
+  "hero": {
+    "kicker": "Already married. Now for the party!",
+    "photoAlt": "At Daniel and Els's wedding: we are next!",
+    "whenLabel": "When",
+    "whereLabel": "Where",
+    "countdown": {
+      "one": "{n} day to go",
+      "other": "{n} days to go",
+      "today": "Today's the day!",
+      "past": "Thank you for celebrating with us!"
+    },
+    "cta": "See the programme"
+  },
+
+  "program": {
+    "title": "Programme",
+    "intro": "Three days together, with the big party on Saturday.",
+    "note": "All times are local time (CEST). We'll share the exact programme and times soon.",
+    "timesSoon": "Times to follow",
+    "mapLink": "Directions in Google Maps",
+    "parkingLabel": "Parking",
+    "days": {
+      "day1": {
+        "short": "Drinks",
+        "name": "Drinks at Grandma's",
+        "tag": "Optional",
+        "text": "A relaxed kick-off at Armin's grandmother's place. Armin spent lots of time here as a kid on family visits, and now you get to see it for yourself. Catch up over a drink. No obligation: if you're already around, do come by! And Grandma? She'll love it.",
+        "place": "At Armin's grandma's",
+        "parking": "Limited, on unpaved ground",
+        "items": {
+          "welcome": "Welcome",
+          "drinks": "Drinks"
+        }
+      },
+      "day2": {
+        "short": "Wedding party",
+        "name": "The wedding party",
+        "tag": "The big party",
+        "text": "Good food, drinks, activities and a ceremony where we exchange our vows. We already did the official part at the town hall, so no registrar this time: just us, you and a big party.",
+        "place": "Drvena Bajka",
+        "parking": "Free on site (gravel)",
+        "items": {
+          "welcome": "Guests arrive",
+          "ceremony": "Ceremony: the vows",
+          "drinks": "Drinks",
+          "dinner": "Dinner",
+          "activities": "Activities",
+          "party": "Party",
+          "end": "The end"
+        }
+      },
+      "day3": {
+        "short": "Pool party",
+        "name": "Hangover Pool Party",
+        "tag": "For the slightly hungover",
+        "text": "There are two cottages and a pool on the party grounds. We'll stay the night there with the bridal party. Friends are welcome to drop by to catch up, relive the night, have a drink, a barbecue and a dip in the pool.",
+        "place": "Drvena Bajka",
+        "parking": "Free on site (gravel)",
+        "items": {
+          "breakfast": "Breakfast and recovery",
+          "bbq": "Barbecue",
+          "pool": "Pool and catching up"
+        }
+      }
+    }
+  },
+
+  "root": {
+    "choose": "Choose your language"
+  }
 }

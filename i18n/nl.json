@@ -1,14 +1,95 @@
 {
-  "_note": "Taal: nl. Laat de AI vullen; laat een moedertaalspreker controleren.",
-  "meta": { "title": "", "description": "" },
-  "nav": { "story": "", "program": "", "location": "", "travel": "", "rsvp": "", "faq": "", "contact": "" },
-  "hero": { "title": "", "subtitle": "", "dates": "", "countdown": "" },
-  "story": { "title": "", "body": "" },
-  "program": { "title": "", "day1": "", "day2": "", "day3": "" },
-  "location": { "title": "", "body": "" },
-  "travel": { "title": "", "body": "" },
-  "rsvp": { "title": "", "deadline": "", "submit": "" },
-  "faq": { "title": "", "items": [] },
-  "contact": { "title": "", "body": "" },
-  "footer": { "text": "" }
+  "_note": "Taal: nl (brontaal). Alle zichtbare tekst van de site staat hier. Tekst tussen [TODO: ...] verschijnt als gele markering op de site.",
+  "langName": "Nederlands",
+  "locale": "nl-NL",
+  "ogLocale": "nl_NL",
+  "country": "Kroatië",
+
+  "meta": {
+    "title": "Dominique & Armin · 14–16 mei 2027",
+    "description": "Alles over ons bruiloftsfeest bij Osijek, Kroatië: programma, locatie, reizen en RSVP."
+  },
+
+  "a11y": {
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "nav": "Hoofdmenu",
+    "languages": "Kies je taal",
+    "external": "opent in een nieuw tabblad"
+  },
+
+  "nav": {
+    "program": "Programma"
+  },
+
+  "hero": {
+    "kicker": "Getrouwd zijn we al. Nu het feest!",
+    "photoAlt": "Op de bruiloft van Daniel en Els: we are next!",
+    "whenLabel": "Wanneer",
+    "whereLabel": "Waar",
+    "countdown": {
+      "one": "Nog {n} dag",
+      "other": "Nog {n} dagen",
+      "today": "Vandaag is het zover!",
+      "past": "Bedankt dat je erbij was!"
+    },
+    "cta": "Bekijk het programma"
+  },
+
+  "program": {
+    "title": "Programma",
+    "intro": "Drie dagen samen, met op zaterdag het grote feest.",
+    "note": "Alle tijden zijn lokale tijd (CEST). Het exacte programma en de tijden maken we binnenkort bekend.",
+    "timesSoon": "Tijden volgen",
+    "mapLink": "Route in Google Maps",
+    "parkingLabel": "Parkeren",
+    "days": {
+      "day1": {
+        "short": "Borrel",
+        "name": "Borrel bij oma",
+        "tag": "Optioneel",
+        "text": "Een rustige aftrap op het terrein van Armins oma. Hier was Armin als kind vaak tijdens familiebezoek, en nu zie je het met eigen ogen. Lekker bijkletsen met een drankje. Geen verplichting: ben je er al, kom vooral langs! En oma? Die vindt het prachtig.",
+        "place": "Bij Armins oma",
+        "parking": "Beperkt, op onverhard terrein",
+        "items": {
+          "welcome": "Ontvangst",
+          "drinks": "Borrel"
+        }
+      },
+      "day2": {
+        "short": "Bruiloftsfeest",
+        "name": "Het bruiloftsfeest",
+        "tag": "Het grote feest",
+        "text": "Lekker eten, drankjes, activiteiten en een ceremonie waarin we elkaar onze geloftes geven. Het officiële gedeelte hebben we al bij de gemeente gedaan, dus dit keer geen trouwambtenaar: alleen wij, jullie en een groot feest.",
+        "place": "Drvena Bajka",
+        "parking": "Gratis op het terrein (grind)",
+        "items": {
+          "welcome": "Ontvangst gasten",
+          "ceremony": "Ceremonie: de geloftes",
+          "drinks": "Borrel",
+          "dinner": "Diner",
+          "activities": "Activiteiten",
+          "party": "Feest",
+          "end": "Einde"
+        }
+      },
+      "day3": {
+        "short": "Pool party",
+        "name": "Hangover Pool Party",
+        "tag": "Voor de brakke mensen",
+        "text": "Op het feestterrein staan twee huisjes en een zwembad. Wij blijven daar met de bridal party slapen. Vrienden zijn welkom om langs te komen: nakletsen, nagenieten, een drankje, barbecue en een duik in het zwembad.",
+        "place": "Drvena Bajka",
+        "parking": "Gratis op het terrein (grind)",
+        "items": {
+          "breakfast": "Ontbijt en uitbrakken",
+          "bbq": "Barbecue",
+          "pool": "Zwembad en nakletsen"
+        }
+      }
+    }
+  },
+
+  "root": {
+    "choose": "Kies je taal"
+  }
 }

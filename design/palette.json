@@ -1,10 +1,24 @@
 {
-  "_note": "Gebruik color-palette.png om de kleuren te kiezen. Groene tinten als primair, rode tinten als accent",
-  "primary": "#",
-  "primaryText": "#",
-  "accent": "#",
-  "background": "#",
-  "text": "#",
-  "frameLine": "#",
-  "white": "#"
+  "_note": "Uit color-palette.png. 60% linnen/wit, 30% groen, 10% rood. Groene tinten zijn te licht voor tekst (contrast < 4.5:1) en alleen decoratief; primaryText is een verdonkerde olijf voor tekst en knoppen.",
+  "primary": "#878344",
+  "primaryText": "#4A4824",
+  "accent": "#5E0D0C",
+  "background": "#EDE8DA",
+  "text": "#390102",
+  "frameLine": "#945051",
+  "white": "#FFFFFF",
+
+  "_all": "Volledig palet met namen uit color-palette.png",
+  "softLinen": "#EDE8DA",
+  "palmLeaf": "#939780",
+  "drySage": "#A8A57A",
+  "olive": "#878344",
+  "smokyRose": "#945051",
+  "blackCherry": "#5E0D0C",
+  "richMahogany": "#390102",
+
+  "_derived": "Afgeleide tinten (niet in het origineel)",
+  "deepOlive": "#4A4824",
+  "paper": "#F8F5EE",
+  "band": "#D8D4BD"
 }

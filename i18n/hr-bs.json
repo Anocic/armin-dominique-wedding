@@ -1,14 +1,120 @@
 {
-  "_note": "Taal: hr en bs. Laat de AI vullen; laat een moedertaalspreker controleren.",
-  "meta": { "title": "", "description": "" },
-  "nav": { "story": "", "program": "", "location": "", "travel": "", "rsvp": "", "faq": "", "contact": "" },
-  "hero": { "title": "", "subtitle": "", "dates": "", "countdown": "" },
-  "story": { "title": "", "body": "" },
-  "program": { "title": "", "day1": "", "day2": "", "day3": "" },
-  "location": { "title": "", "body": "" },
-  "travel": { "title": "", "body": "" },
-  "rsvp": { "title": "", "deadline": "", "submit": "" },
-  "faq": { "title": "", "items": [] },
-  "contact": { "title": "", "body": "" },
-  "footer": { "text": "" }
+  "_note": "Jezik: hr (hrvatski) i bs (bosanski). Ova datoteka je hrvatska verzija. Blok \"bs\" na dnu sadrži samo riječi/rečenice koje se razlikuju u bosanskom; sve ostalo bosanska stranica preuzima odavde. Neka izvorni govornik provjeri tekst.",
+  "langName": "Hrvatski",
+  "locale": "hr-HR",
+  "ogLocale": "hr_HR",
+  "country": "Hrvatska",
+
+  "meta": {
+    "title": "Dominique & Armin · 14.–16. svibnja 2027.",
+    "description": "Sve o našoj svadbenoj proslavi kod Osijeka: program, lokacija, putovanje i potvrda dolaska."
+  },
+
+  "a11y": {
+    "skip": "Preskoči na sadržaj",
+    "menu": "Izbornik",
+    "nav": "Glavni izbornik",
+    "languages": "Odaberite jezik",
+    "external": "otvara se u novoj kartici"
+  },
+
+  "nav": {
+    "program": "Program"
+  },
+
+  "hero": {
+    "kicker": "Već smo vjenčani. Sada slijedi proslava!",
+    "photoAlt": "Na vjenčanju Daniela i Els: mi smo sljedeći!",
+    "whenLabel": "Kada",
+    "whereLabel": "Gdje",
+    "countdown": {
+      "one": "Još {n} dan",
+      "few": "Još {n} dana",
+      "other": "Još {n} dana",
+      "today": "Danas je taj dan!",
+      "past": "Hvala što ste slavili s nama!"
+    },
+    "cta": "Pogledajte program"
+  },
+
+  "program": {
+    "title": "Program",
+    "intro": "Tri dana zajedno, a u subotu velika proslava.",
+    "note": "Sva vremena su po lokalnom vremenu (CEST). Točan program i vremena objavit ćemo uskoro.",
+    "timesSoon": "Vrijeme uskoro",
+    "mapLink": "Ruta na Google Maps",
+    "parkingLabel": "Parking",
+    "days": {
+      "day1": {
+        "short": "Druženje",
+        "name": "Druženje kod bake",
+        "tag": "Neobavezno",
+        "text": "Opušten početak na imanju Arminove bake. Ovdje je Armin kao dijete često boravio tijekom posjeta obitelji, a sada to mjesto možete vidjeti svojim očima. Popričajmo uz piće. Nije obavezno: ako ste već tu, slobodno svratite! A baka? Ona će biti presretna.",
+        "place": "Kod Arminove bake",
+        "parking": "Ograničen, neasfaltirano tlo",
+        "items": {
+          "welcome": "Doček",
+          "drinks": "Druženje uz piće"
+        }
+      },
+      "day2": {
+        "short": "Svadba",
+        "name": "Svadbena proslava",
+        "tag": "Glavni događaj",
+        "text": "Dobra hrana, piće, aktivnosti i ceremonija na kojoj ćemo razmijeniti zavjete. Službeni dio već smo obavili u općini, pa ovaj put nema matičara: samo mi, Vi i velika proslava.",
+        "place": "Drvena Bajka",
+        "parking": "Besplatan na imanju (šljunak)",
+        "items": {
+          "welcome": "Doček gostiju",
+          "ceremony": "Ceremonija: zavjeti",
+          "drinks": "Piće i druženje",
+          "dinner": "Večera",
+          "activities": "Aktivnosti",
+          "party": "Zabava",
+          "end": "Kraj"
+        }
+      },
+      "day3": {
+        "short": "Pool party",
+        "name": "Hangover Pool Party",
+        "tag": "Za mamurne",
+        "text": "Na imanju se nalaze dvije kućice i bazen. Mi ćemo tamo prespavati sa svadbenom ekipom. Prijatelji su dobrodošli svratiti: na priču, piće, roštilj i kupanje u bazenu, dok se još prepričava sinoćnja zabava.",
+        "place": "Drvena Bajka",
+        "parking": "Besplatan na imanju (šljunak)",
+        "items": {
+          "breakfast": "Doručak i oporavak",
+          "bbq": "Roštilj",
+          "pool": "Bazen i druženje"
+        }
+      }
+    }
+  },
+
+  "root": {
+    "choose": "Odaberite jezik"
+  },
+
+  "bs": {
+    "langName": "Bosanski",
+    "locale": "bs-BA",
+    "ogLocale": "bs_BA",
+    "monthNames": ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "augusta", "septembra", "oktobra", "novembra", "decembra"],
+    "meta": {
+      "title": "Dominique & Armin · 14.–16. maja 2027."
+    },
+    "a11y": {
+      "menu": "Meni",
+      "nav": "Glavni meni"
+    },
+    "program": {
+      "note": "Sva vremena su po lokalnom vremenu (CEST). Tačan program i vremena objavit ćemo uskoro.",
+      "days": {
+        "day1": {
+          "text": "Opušten početak na imanju Arminove nane. Ovdje je Armin kao dijete često boravio tokom posjeta porodici, a sada to mjesto možete vidjeti svojim očima. Popričajmo uz piće. Nije obavezno: ako ste već tu, slobodno svratite! A nana? Ona će biti presretna.",
+          "name": "Druženje kod nane",
+          "place": "Kod Arminove nane"
+        }
+      }
+    }
+  }
 }

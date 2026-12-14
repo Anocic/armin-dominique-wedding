@@ -1,0 +1,41 @@
+{%- set t = lang.t -%}
+{%- set base = site.origin + site.pathPrefix -%}
+<!doctype html>
+<html lang="{{ lang.code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ t.meta.title }}</title>
+  <meta name="description" content="{{ t.meta.description }}">
+  <meta name="theme-color" content="#EDE8DA">
+  <meta name="color-scheme" content="light">
+
+  <link rel="canonical" href="{{ base }}{{ lang.code }}/">
+  {%- for l in languages %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ base }}{{ l.code }}/">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ base }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ t.meta.title }}">
+  <meta property="og:description" content="{{ t.meta.description }}">
+  <meta property="og:url" content="{{ base }}{{ lang.code }}/">
+  <meta property="og:locale" content="{{ t.ogLocale }}">
+  <meta property="og:image" content="{% ogImage site.heroPhoto %}">
+
+  <link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/kaushan-script-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ t.a11y.skip }}</a>
+  {% include "header.njk" %}
+  <main id="main">
+    {{ content | safe }}
+  </main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{%- set t = lang.t -%}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="monogram" href="#top">{{ site.monogram }}</a>
+
+    <nav class="main-nav" aria-label="{{ t.a11y.nav }}">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>{{ t.a11y.menu }}
+      </button>
+      <ul class="menu" id="menu">
+        {%- for s in site.sections %}
+        <li><a href="#{{ s }}">{{ t.nav[s] }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+
+    <nav class="lang-switch" aria-label="{{ t.a11y.languages }}">
+      <ul>
+        {%- for l in languages %}
+        <li>
+          <a href="/{{ l.code }}/" hreflang="{{ l.code }}" lang="{{ l.code }}" data-lang="{{ l.code }}"
+            {%- if l.code == lang.code %} aria-current="page"{% endif %}>
+            <span aria-hidden="true">{{ l.code | upper }}</span><span class="sr-only">{{ l.t.langName }}</span>
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
