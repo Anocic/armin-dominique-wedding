@@ -1,0 +1,36 @@
+{%- set t = lang.t -%}
+<section class="story" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">{{ t.story.eyebrow }}</p>
+      <h2 class="section-title" id="story-title">{{ t.story.title }}</h2>
+    </header>
+
+    <div class="story-grid">
+      <div class="story-text">
+        {%- for key in ["met", "proposal", "croatia"] %}
+        <div class="story-block reveal">
+          <h3>{{ t.story[key].title }}</h3>
+          <p>{{ t.story[key].text | md | safe }}</p>
+        </div>
+        {%- endfor %}
+      </div>
+
+      <div class="story-photos">
+        {%- for photo in site.storyPhotos %}
+        <figure class="snapshot reveal">
+          <div class="polaroid"{% if photo.position %} style="--pos: {{ photo.position }}"{% endif %}>
+            {% image photo.src, "", "(min-width: 60em) 240px, 60vw" %}
+          </div>
+          <figcaption>{{ t.story.photos[photo.caption] }}</figcaption>
+        </figure>
+        {%- endfor %}
+      </div>
+    </div>
+
+    <aside class="signpost" aria-label="{{ t.story.message.title }}">
+      <p class="signpost__title">{{ t.story.message.title }}</p>
+      <p class="signpost__text">{{ t.story.message.text | md | safe }}</p>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,15 @@
+{%- set t = lang.t -%}
+<section class="welcome" id="welcome" aria-labelledby="welcome-title">
+  <div class="wrap welcome-inner">
+    <h2 class="welcome-title" id="welcome-title">{{ t.welcome.title }}</h2>
+    <p class="welcome-text">{{ t.welcome.text | md | safe }}</p>
+    {%- if site.brevoFormUrl %}
+    <a class="btn btn--ghost" href="{{ site.brevoFormUrl }}" target="_blank" rel="noopener">
+      <span class="icon" aria-hidden="true">{% include "icons/mail.svg" %}</span>{{ t.welcome.button }}<span class="sr-only"> ({{ t.a11y.external }})</span>
+    </a>
+    <p class="small">{{ t.welcome.privacy }}</p>
+    {%- else %}
+    <p>{{ t.welcome.notReady | md | safe }}</p>
+    {%- endif %}
+  </div>
+</section>
