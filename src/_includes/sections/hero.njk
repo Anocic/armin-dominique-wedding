@@ -1,0 +1,48 @@
+{%- set t = lang.t -%}
+{%- set venue = site.locations.venue -%}
+{%- set names = site.couple.split(" & ") -%}
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-head">
+      <p class="kicker">{{ t.hero.kicker | md | safe }}</p>
+      <h1 class="names" id="hero-title">{{ names[0] }} <span class="amp">&amp;</span> {{ names[1] }}</h1>
+    </div>
+
+    <figure class="hero-photo">
+      <div class="polaroid">
+        {% image site.heroPhoto, t.hero.photoAlt, "(min-width: 60em) 420px, 80vw", true %}
+      </div>
+      <span class="sprig" aria-hidden="true">{% include "icons/sprig.svg" %}</span>
+    </figure>
+
+    <div class="hero-details">
+      <dl class="date-block">
+        <div class="date-block__when">
+          <dt class="sr-only">{{ t.hero.whenLabel }}</dt>
+          <dd>
+            <ul>
+              {%- for day in site.program %}
+              <li{% if day.highlight %} class="is-main"{% endif %}>
+                <time datetime="{{ day.date }}">{{ day.date | numericDate }}</time>
+                <span class="date-block__label">{{ t.program.days[day.id].short }}</span>
+              </li>
+              {%- endfor %}
+            </ul>
+          </dd>
+        </div>
+        <div class="date-block__where">
+          <dt class="sr-only">{{ t.hero.whereLabel }}</dt>
+          <dd>
+            <span class="icon" aria-hidden="true">{% include "icons/pin.svg" %}</span>
+            <span><strong>{{ venue.name }}</strong>{% for part in venue.address.split(", ") %}<br>{{ part }}{% endfor %}, {{ t.country }}</span>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="countdown" data-countdown data-date="{{ site.mainDate }}" data-locale="{{ t.locale }}"
+        data-strings="{{ t.hero.countdown | json }}" aria-live="off" hidden></p>
+
+      <a class="btn" href="#program">{{ t.hero.cta }}</a>
+    </div>
+  </div>
+</section>

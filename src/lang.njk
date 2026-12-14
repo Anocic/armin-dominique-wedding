@@ -1,0 +1,11 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "/{{ lang.code }}/"
+layout: base.njk
+---
+{%- set t = lang.t -%}
+{% include "sections/hero.njk" %}
+{% include "sections/program.njk" %}

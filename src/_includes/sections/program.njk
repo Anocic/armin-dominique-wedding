@@ -1,0 +1,58 @@
+{%- set t = lang.t -%}
+<section class="program band" id="program" aria-labelledby="program-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">14 – 16.05.2027</p>
+      <h2 class="section-title" id="program-title">{{ t.program.title }}</h2>
+      <p class="section-intro">{{ t.program.intro | md | safe }}</p>
+    </header>
+
+    <ol class="days" role="list">
+      {%- for day in site.program %}
+      {%- set d = t.program.days[day.id] %}
+      {%- set loc = site.locations[day.location] %}
+      {%- set hasTimes = day.items | selectattr("time") | length %}
+      <li class="day reveal{% if day.highlight %} day--main{% endif %}">
+        <article aria-labelledby="{{ day.id }}-title">
+          <header class="day-head">
+            <span class="day-icon" aria-hidden="true">{% include "icons/" + day.icon + ".svg" %}</span>
+            <p class="day-date"><time datetime="{{ day.date }}">{{ day.date | localDate(t.locale, t.monthNames) }}</time></p>
+            <h3 class="day-title" id="{{ day.id }}-title">{{ d.name }}</h3>
+            <p class="tag">{{ d.tag }}</p>
+          </header>
+
+          <p class="day-text">{{ d.text | md | safe }}</p>
+
+          <ol class="timeline{% if hasTimes %} has-times{% endif %}" role="list">
+            {%- for item in day.items %}
+            <li>
+              {%- if hasTimes %}<span class="timeline__time">{{ item.time }}</span>{% endif %}
+              <span class="timeline__label">{{ d.items[item.key] | md | safe }}</span>
+            </li>
+            {%- endfor %}
+          </ol>
+          {%- if not hasTimes %}
+          <p class="times-soon">{{ t.program.timesSoon }}</p>
+          {%- endif %}
+
+          <div class="day-place">
+            <p class="day-place__where">
+              <span class="icon" aria-hidden="true">{% include "icons/pin.svg" %}</span>
+              <span><strong>{{ d.place }}</strong><br>{{ loc.address }}, {{ t.country }}</span>
+            </p>
+            <p class="day-place__parking">
+              <span class="icon" aria-hidden="true">{% include "icons/parking.svg" %}</span>
+              <span><span class="sr-only">{{ t.program.parkingLabel }}: </span>{{ d.parking }}</span>
+            </p>
+            <a class="btn btn--ghost" href="{{ loc.maps }}" target="_blank" rel="noopener">
+              {{ t.program.mapLink }}<span class="sr-only"> ({{ t.a11y.external }})</span>
+            </a>
+          </div>
+        </article>
+      </li>
+      {%- endfor %}
+    </ol>
+
+    <p class="note">{{ t.program.note | md | safe }}</p>
+  </div>
+</section>
