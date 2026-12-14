@@ -42,7 +42,10 @@
       <p class="countdown" data-countdown data-date="{{ site.mainDate }}" data-locale="{{ t.locale }}"
         data-strings="{{ t.hero.countdown | json }}" aria-live="off" hidden></p>
 
-      <a class="btn" href="#program">{{ t.hero.cta }}</a>
+      <div class="btn-row">
+        <a class="btn" href="#rsvp">{{ t.hero.ctaRsvp }}</a>
+        <a class="btn btn--ghost" href="#program">{{ t.hero.cta }}</a>
+      </div>
     </div>
   </div>
 </section>
