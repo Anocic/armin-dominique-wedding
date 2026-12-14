@@ -1,5 +1,5 @@
 # Programma
-Alle tijden zijn lokale tijd (Kroatië, CEST).
+Alle tijden zijn lokale tijd (Kroatië, CEST). Exacte programma en tijden worden binnenkort bekend gemaakt.
 
 ## 14 mei: borrel
 | Tijd | Onderdeel |

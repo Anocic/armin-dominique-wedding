@@ -6,7 +6,5 @@
 | Plaats         | Bilje                                    |                                      |
 | Stad           | Osijek                                   |                                      |
 | Land           | NL: Kroatië / EN: Croatia / HR: Hrvatska |                                      |
-| Locatie        | Drvena Bajka                             | TODO: vertaling/betekenis bevestigen |
-| Bruiloftsfeest | TODO                                     |                                      |
-| Day after      | TODO (NL: "uitbrakdag"?)                 |                                      |
-| Bridal party   | TODO                                     |                                      |
+| Locatie        | Drvena Bajka                             |                                      |
+| Day after      | Hangover Pool Party                 |                                      |
