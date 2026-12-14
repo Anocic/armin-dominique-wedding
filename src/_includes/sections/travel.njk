@@ -1,0 +1,78 @@
+{%- set t = lang.t -%}
+{%- set tr = t.travel -%}
+{%- macro ext(t) %}<span class="sr-only"> ({{ t.a11y.external }})</span>{% endmacro -%}
+{%- macro routeLink(r) -%}
+https://www.google.com/maps/dir/?api=1&origin={{ r.origin | urlencode }}&destination={{ r.destination | urlencode }}&travelmode=driving
+{%- endmacro -%}
+<section class="travel" id="travel" aria-labelledby="travel-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">{{ tr.eyebrow }}</p>
+      <h2 class="section-title" id="travel-title">{{ tr.title }}</h2>
+      <p class="section-intro">{{ tr.intro | md | safe }}</p>
+    </header>
+
+    <div class="cards cards--2">
+      <article class="card option reveal" aria-labelledby="drive-title">
+        <span class="card-icon" aria-hidden="true">{% include "icons/car.svg" %}</span>
+        <h3 id="drive-title">{{ tr.drive.title }}</h3>
+        <p>{{ tr.drive.text | md | safe }}</p>
+        {%- set utr = site.routes | first %}
+        <p class="route-line"><strong>{{ tr.routes[utr.id] }}</strong><br>{{ tr.routes.format | replace("{km}", utr.km | num(t.locale)) | replace("{h}", utr.hours) }}</p>
+        <div class="btn-row">
+          <a class="btn btn--ghost" href="{{ routeLink(utr) }}" target="_blank" rel="noopener">{{ t.program.mapLink }}{{ ext(t) }}</a>
+        </div>
+      </article>
+
+      <article class="card option reveal" aria-labelledby="fly-title">
+        <span class="card-icon" aria-hidden="true">{% include "icons/plane.svg" %}</span>
+        <h3 id="fly-title">{{ tr.fly.title }}</h3>
+        <p>{{ tr.fly.text | md | safe }}</p>
+        <h4>{{ tr.fly.searchTitle }}</h4>
+        <ul class="link-list" role="list">
+          {%- for f in site.flights.routes %}
+          <li><a href="https://www.google.com/travel/flights?q=Flights%20from%20{{ f.from }}%20to%20{{ f.to }}%20on%20{{ site.flights.out }}%20through%20{{ site.flights.back }}&amp;hl={{ t.links.flightsLang }}&amp;curr=EUR" target="_blank" rel="noopener">{{ f.fromName }} → {{ f.toName }}{{ ext(t) }}</a></li>
+          {%- endfor %}
+        </ul>
+        <p class="small">{{ tr.fly.osijek | md | safe }} <a href="{{ site.osijekAirport }}" target="_blank" rel="noopener">{{ tr.fly.osijekLink }}{{ ext(t) }}</a></p>
+      </article>
+    </div>
+
+    <div class="cards cards--2 travel-extra">
+      <article class="card reveal" aria-labelledby="car-title">
+        <h3 id="car-title">{{ tr.car.title }}</h3>
+        <p>{{ tr.car.text | md | safe }}</p>
+        <a class="btn btn--ghost" href="{{ t.links.rentalcars }}" target="_blank" rel="noopener">{{ tr.car.link }}{{ ext(t) }}</a>
+      </article>
+
+      <article class="card reveal" aria-labelledby="routes-title">
+        <h3 id="routes-title">{{ tr.routes.title }}</h3>
+        <ul class="routes" role="list">
+          {%- for r in site.routes %}
+          <li>
+            <span class="routes__label">{{ tr.routes[r.id] }}</span>
+            <span class="routes__meta">{{ tr.routes.format | replace("{km}", r.km | num(t.locale)) | replace("{h}", r.hours) }}</span>
+            <a href="{{ routeLink(r) }}" target="_blank" rel="noopener">{{ tr.routes.mapLink }}<span class="sr-only">: {{ tr.routes[r.id] }} ({{ t.a11y.external }})</span></a>
+          </li>
+          {%- endfor %}
+        </ul>
+        <p class="small">{{ tr.routes.note }}</p>
+      </article>
+    </div>
+
+    <div class="stay">
+      <h3 class="sub-title"><span class="icon" aria-hidden="true">{% include "icons/bed.svg" %}</span>{{ tr.stay.title }}</h3>
+      <p class="section-intro">{{ tr.stay.intro | md | safe }}</p>
+      <div class="cards cards--3">
+        {%- for s in site.stays %}
+        {%- set opt = tr.stay.options[s.id] %}
+        <article class="card stay-card reveal" aria-labelledby="stay-{{ s.id }}">
+          <h4 id="stay-{{ s.id }}">{{ opt.title }}</h4>
+          <p>{{ opt.text | md | safe }}</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query={{ s.query | urlencode }}" target="_blank" rel="noopener">{{ tr.stay.mapLink }}<span class="sr-only">: {{ opt.title }} ({{ t.a11y.external }})</span></a>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

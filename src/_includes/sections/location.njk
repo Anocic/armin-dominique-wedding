@@ -1,0 +1,40 @@
+{%- set t = lang.t -%}
+{%- set venue = site.locations.venue -%}
+{%- set grandma = site.locations.grandma -%}
+<section class="location" id="location" aria-labelledby="location-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">{{ t.location.eyebrow }}</p>
+      <h2 class="section-title" id="location-title">{{ t.location.title }}</h2>
+      <p class="section-intro">{{ t.location.intro | md | safe }}</p>
+    </header>
+
+    <div class="cards cards--2">
+      <article class="card place-card place-card--main reveal" aria-labelledby="venue-title">
+        <p class="card-kicker">{{ t.location.venueWhen }}</p>
+        <h3 id="venue-title">{{ venue.name }}</h3>
+        <ul class="facts" role="list">
+          <li><span class="icon" aria-hidden="true">{% include "icons/pin.svg" %}</span><span>{{ venue.address }}, {{ t.country }}</span></li>
+          <li><span class="icon" aria-hidden="true">{% include "icons/parking.svg" %}</span><span><span class="sr-only">{{ t.program.parkingLabel }}: </span>{{ t.program.days.day2.parking }}</span></li>
+          <li><span class="icon" aria-hidden="true">{% include "icons/route.svg" %}</span><span>{{ t.location.fromCity }}</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn" href="{{ venue.maps }}" target="_blank" rel="noopener">{{ t.program.mapLink }}<span class="sr-only"> ({{ t.a11y.external }})</span></a>
+          <a class="btn btn--ghost" href="{{ venue.website }}" target="_blank" rel="noopener"><span class="icon" aria-hidden="true">{% include "icons/globe.svg" %}</span>{{ t.location.website }}<span class="sr-only"> ({{ t.a11y.external }})</span></a>
+        </div>
+      </article>
+
+      <article class="card place-card reveal" aria-labelledby="grandma-title">
+        <p class="card-kicker">{{ t.location.grandmaWhen }}</p>
+        <h3 id="grandma-title">{{ t.program.days.day1.place }}</h3>
+        <ul class="facts" role="list">
+          <li><span class="icon" aria-hidden="true">{% include "icons/pin.svg" %}</span><span>{{ grandma.address }}, {{ t.country }}</span></li>
+          <li><span class="icon" aria-hidden="true">{% include "icons/parking.svg" %}</span><span><span class="sr-only">{{ t.program.parkingLabel }}: </span>{{ t.program.days.day1.parking }}</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn--ghost" href="{{ grandma.maps }}" target="_blank" rel="noopener">{{ t.program.mapLink }}<span class="sr-only"> ({{ t.a11y.external }})</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
