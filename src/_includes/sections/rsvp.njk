@@ -1,0 +1,83 @@
+{%- set t = lang.t -%}
+{%- set r = t.rsvp -%}
+{%- set f = site.rsvp.fields -%}
+{%- set ready = site.rsvp.formId and f.names and f.day15 -%}
+{%- set emailHtml -%}
+{%- if site.rsvp.contactEmail %}<a href="mailto:{{ site.rsvp.contactEmail }}">{{ site.rsvp.contactEmail }}</a>{% else %}{{ r.emailMissing | md | safe }}{% endif -%}
+{%- endset -%}
+{%- macro personRow(n, r, f) -%}
+<div class="person" data-person>
+  <p class="person__title" data-person-title>{{ r.person | replace("{n}", n) }}</p>
+  <div class="field">
+    <label for="p{{ n }}-name">{{ r.nameLabel }}</label>
+    <input id="p{{ n }}-name" name="{{ f.names }}" type="text" autocomplete="{{ 'name' if n == 1 else 'off' }}" required data-name>
+  </div>
+  <div class="field">
+    <label for="p{{ n }}-diet">{{ r.dietLabel }} <span class="optional">({{ r.optional }})</span></label>
+    <input id="p{{ n }}-diet" name="{{ f.diets }}" type="text" placeholder="{{ r.dietPlaceholder }}" data-diet>
+  </div>
+  <button type="button" class="link-btn" data-remove hidden>{{ r.removePerson | replace("{n}", n) }}</button>
+</div>
+{%- endmacro -%}
+
+<section class="rsvp band" id="rsvp" aria-labelledby="rsvp-title">
+  <div class="wrap wrap--narrow">
+    <header class="section-head">
+      <p class="eyebrow">{{ r.eyebrow }}</p>
+      <h2 class="section-title" id="rsvp-title">{{ r.title }}</h2>
+      <p class="section-intro">{{ r.intro | md | safe }}</p>
+    </header>
+
+    {%- if not ready %}
+    <p class="notice">{{ r.notReady | md | safe }}</p>
+    {%- endif %}
+
+    <form class="card rsvp-form" method="post" action="https://docs.google.com/forms/d/e/{{ site.rsvp.formId }}/formResponse"
+      data-rsvp data-ready="{{ 'true' if ready else 'false' }}" data-fields="{{ f | json }}"
+      data-person-label="{{ r.person }}" data-remove-label="{{ r.removePerson }}">
+
+      <fieldset class="people">
+        <legend>{{ r.peopleLegend }}</legend>
+        <div class="people__list" data-people>
+          {{ personRow(1, r, f) }}
+        </div>
+        <template data-person-template>{{ personRow("__N__", r, f) }}</template>
+        <button type="button" class="btn btn--ghost btn--small" data-add hidden>+ {{ r.addPerson }}</button>
+      </fieldset>
+
+      <fieldset class="choice">
+        <legend>{{ r.day15.legend }}</legend>
+        <label class="choice__option"><input type="radio" name="{{ f.day15 }}" value="yes" required> {{ r.day15.yes }}</label>
+        <label class="choice__option"><input type="radio" name="{{ f.day15 }}" value="no"> {{ r.day15.no }}</label>
+      </fieldset>
+
+      <fieldset class="choice">
+        <legend>{{ r.day14.legend }}</legend>
+        <label class="choice__option"><input type="radio" name="{{ f.day14 }}" value="yes" required> {{ r.day14.yes }}</label>
+        <label class="choice__option"><input type="radio" name="{{ f.day14 }}" value="no"> {{ r.day14.no }}</label>
+        <label class="choice__option"><input type="radio" name="{{ f.day14 }}" value="maybe"> {{ r.day14.maybe }}</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="rsvp-stay">{{ r.stayLabel }} <span class="optional">({{ r.optional }})</span></label>
+        <p class="hint" id="rsvp-stay-hint">{{ r.stayHint }}</p>
+        <textarea id="rsvp-stay" name="{{ f.stay }}" rows="2" aria-describedby="rsvp-stay-hint"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="rsvp-message">{{ r.messageLabel }} <span class="optional">({{ r.optional }})</span></label>
+        <textarea id="rsvp-message" name="{{ f.message }}" rows="3"></textarea>
+      </div>
+
+      <input type="hidden" name="{{ f.language }}" value="{{ lang.code }}">
+
+      <button class="btn" type="submit" data-submit data-sending="{{ r.sending }}"{% if not ready %} disabled{% endif %}>{{ r.submit }}</button>
+      <p class="form-error" role="alert" data-error hidden>{{ r.error }}</p>
+    </form>
+
+    <div class="card rsvp-thanks" data-thanks tabindex="-1" hidden>
+      <h3>{{ r.thanksTitle }}</h3>
+      <p>{{ r.thanksText | md | replace("{email}", emailHtml) | safe }}</p>
+    </div>
+  </div>
+</section>

@@ -59,7 +59,84 @@
     } catch (e) { /* leave hidden */ }
   }
 
-  // 4. Gentle fade-in of cards (CSS skips this for prefers-reduced-motion).
+  // 4. RSVP form: add/remove people, then post everything to Google Forms in the background.
+  //    Without JavaScript the form still posts directly to Google (one person only).
+  var form = document.querySelector("[data-rsvp]");
+  if (form) {
+    var list = form.querySelector("[data-people]");
+    var template = form.querySelector("[data-person-template]");
+    var addBtn = form.querySelector("[data-add]");
+    var fields = JSON.parse(form.dataset.fields || "{}");
+    var counter = 1;
+
+    var renumber = function () {
+      var people = list.querySelectorAll("[data-person]");
+      people.forEach(function (person, i) {
+        var n = i + 1;
+        person.querySelector("[data-person-title]").textContent = form.dataset.personLabel.replace("{n}", n);
+        var remove = person.querySelector("[data-remove]");
+        remove.textContent = form.dataset.removeLabel.replace("{n}", n);
+        remove.hidden = people.length === 1;
+      });
+    };
+
+    addBtn.hidden = false;
+    addBtn.addEventListener("click", function () {
+      counter += 1;
+      var html = template.innerHTML.replace(/__N__/g, "x" + counter);
+      list.insertAdjacentHTML("beforeend", html);
+      renumber();
+      list.lastElementChild.querySelector("[data-name]").focus();
+    });
+    list.addEventListener("click", function (e) {
+      var remove = e.target.closest("[data-remove]");
+      if (!remove) return;
+      remove.closest("[data-person]").remove();
+      renumber();
+      list.querySelector("[data-name]").focus();
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.dataset.ready !== "true") return;
+      var submit = form.querySelector("[data-submit]");
+      var error = form.querySelector("[data-error]");
+      var label = submit.textContent;
+
+      // Combine all people into one "names" and one "diets" answer.
+      var people = Array.prototype.map.call(list.querySelectorAll("[data-person]"), function (p) {
+        return { name: p.querySelector("[data-name]").value.trim(), diet: p.querySelector("[data-diet]").value.trim() };
+      }).filter(function (p) { return p.name; });
+
+      var data = new FormData(form);
+      data.delete(fields.names);
+      data.delete(fields.diets);
+      data.append(fields.names, people.map(function (p) { return p.name; }).join("\n"));
+      if (fields.diets) {
+        data.append(fields.diets, people.map(function (p) { return p.name + ": " + (p.diet || "-"); }).join("\n"));
+      }
+
+      submit.disabled = true;
+      submit.textContent = submit.dataset.sending;
+      error.hidden = true;
+
+      fetch(form.action, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) })
+        .then(function () {
+          // no-cors gives an opaque response: a network success is the best signal we get.
+          form.hidden = true;
+          var thanks = document.querySelector("[data-thanks]");
+          thanks.hidden = false;
+          thanks.focus();
+        })
+        .catch(function () {
+          error.hidden = false;
+          submit.disabled = false;
+          submit.textContent = label;
+        });
+    });
+  }
+
+  // 5. Gentle fade-in of cards (CSS skips this for prefers-reduced-motion).
   var items = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
