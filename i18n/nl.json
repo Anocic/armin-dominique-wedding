@@ -1,0 +1,14 @@
+{
+  "_note": "Taal: nl. Laat de AI vullen; laat een moedertaalspreker controleren.",
+  "meta": { "title": "", "description": "" },
+  "nav": { "story": "", "program": "", "location": "", "travel": "", "rsvp": "", "faq": "", "contact": "" },
+  "hero": { "title": "", "subtitle": "", "dates": "", "countdown": "" },
+  "story": { "title": "", "body": "" },
+  "program": { "title": "", "day1": "", "day2": "", "day3": "" },
+  "location": { "title": "", "body": "" },
+  "travel": { "title": "", "body": "" },
+  "rsvp": { "title": "", "deadline": "", "submit": "" },
+  "faq": { "title": "", "items": [] },
+  "contact": { "title": "", "body": "" },
+  "footer": { "text": "" }
+}
