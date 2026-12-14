@@ -19,7 +19,13 @@
   },
 
   "nav": {
-    "program": "Programme"
+    "story": "Our story",
+    "program": "Programme",
+    "location": "Location",
+    "travel": "Travel & stay",
+    "rsvp": "RSVP",
+    "faq": "Good to know",
+    "contact": "Contact"
   },
 
   "hero": {
@@ -33,7 +39,42 @@
       "today": "Today's the day!",
       "past": "Thank you for celebrating with us!"
     },
-    "cta": "See the programme"
+    "cta": "See the programme",
+    "ctaRsvp": "Let us know if you're coming"
+  },
+
+  "welcome": {
+    "title": "Hello friends and family!",
+    "text": "On this site you'll find all the practical information about our wedding party. We'll add new information over time. Want to stay in the loop? Sign up for email updates and you'll get a message whenever we make an important update to the site.",
+    "button": "Keep me posted",
+    "privacy": "We only use your email address for updates about the wedding. You can unsubscribe at any time.",
+    "notReady": "[TODO: connect Brevo sign-up form]"
+  },
+
+  "story": {
+    "eyebrow": "About us",
+    "title": "Our story",
+    "met": {
+      "title": "How we met",
+      "text": "Well, we know each other from university. We'd already bumped into each other as little 18-year-olds, but it wasn't until we were 21 that we really noticed each other."
+    },
+    "proposal": {
+      "title": "The proposal",
+      "text": "Somewhere high up on a cliff in Portugal, surrounded by friends."
+    },
+    "croatia": {
+      "title": "Why Croatia?",
+      "text": "Armin is from Croatia: he was born in Osijek. His mother's side of the family is from Bosnia, from the area around Sarajevo. All his life he has gone back every year to visit family. We're celebrating there not only to make it easier for Armin's family, but also because it's the perfect chance for our friends to get to know Croatian and Bosnian culture. A unique get-together of family and friends."
+    },
+    "message": {
+      "title": "One more thing",
+      "text": "Please don't pee on the grass."
+    },
+    "photos": {
+      "beforeWeKnew": "A bizarre photo, years before we really got to know each other",
+      "aus": "In Australia with two crazy creatures and a kangaroo",
+      "hands": "Our hands, both wearing an engagement ring"
+    }
   },
 
   "program": {
@@ -87,6 +128,182 @@
         }
       }
     }
+  },
+
+  "location": {
+    "eyebrow": "Where",
+    "title": "Location",
+    "intro": "On Saturday and Sunday we celebrate at Drvena Bajka (literally: ‘wooden fairy tale’) in Bilje, a village just outside Osijek.",
+    "venueWhen": "15 & 16 May",
+    "grandmaWhen": "14 May",
+    "fromCity": "From Osijek city centre it's about 15 minutes by car.",
+    "website": "Drvena Bajka website"
+  },
+
+  "travel": {
+    "eyebrow": "Getting there",
+    "title": "Travel & stay",
+    "intro": "The wedding is near Osijek in Croatia. For many of you that's quite a trip. From the Netherlands there are two options:",
+    "drive": {
+      "title": "The authentic experience: drive",
+      "text": "Drive about 1,600 km to Osijek, just like Armin did every summer holiday with Sander and his parents."
+    },
+    "fly": {
+      "title": "The fast way: fly",
+      "text": "Flying to Zagreb is the most convenient, but Budapest works too. You can fly from Schiphol, Eindhoven and Weeze. Weeze is just across the border in Germany, close to Arnhem. From there you fly Ryanair, usually very cheap, but do read the small print or it'll cost you a kidney. Parking plus flying from Weeze is often cheaper than a return from Schiphol.",
+      "searchTitle": "Search flights (13–17 May)",
+      "osijek": "Osijek has a small airport of its own, about 25 minutes from the venue. It has very few connections though (for example via Munich), so feel free to look, but don't count on it.",
+      "osijekLink": "Osijek Airport"
+    },
+    "car": {
+      "title": "Car hire",
+      "text": "Hire cars are very cheap in Croatia: on average you'll pay 10 to 20 euros a day.",
+      "link": "Car hire at Zagreb Airport"
+    },
+    "routes": {
+      "title": "Travel times",
+      "note": "Approximate, without breaks or traffic.",
+      "format": "± {km} km · ± {h} hours' drive",
+      "mapLink": "Route",
+      "utr": "Utrecht → Osijek",
+      "zag": "Zagreb Airport → Bilje",
+      "bud": "Budapest Airport → Bilje"
+    },
+    "stay": {
+      "title": "Where to stay",
+      "intro": "We recommend booking a hotel or apartment in Osijek. Three good options:",
+      "mapLink": "View on the map",
+      "options": {
+        "tvrda": {
+          "title": "Tvrđa, the old town",
+          "text": "The nicest and prettiest spot, by day and by night: the old university quarter around Trg Svetog Trojstva. From there it's about a 6 km drive to the venue."
+        },
+        "centre": {
+          "title": "Osijek city centre",
+          "text": "There are plenty of options in the rest of Osijek. Look around the centre (Trg Ante Starčevića) and check whether you can park for free."
+        },
+        "bilje": {
+          "title": "Bilje",
+          "text": "You can also stay in Bilje, the village where the venue is. Nice and quiet, and close to the beautiful Kopački rit nature park."
+        }
+      }
+    }
+  },
+
+  "rsvp": {
+    "eyebrow": "By 1 February 2027",
+    "title": "RSVP",
+    "intro": "Please let us know by 1 February 2027 whether you can make it. You can sign up everyone on your invitation at once, children too.",
+    "peopleLegend": "Who's coming?",
+    "person": "Person {n}",
+    "nameLabel": "Name",
+    "dietLabel": "Dietary needs or allergies",
+    "dietPlaceholder": "E.g. vegetarian, no nuts",
+    "addPerson": "Add someone else",
+    "removePerson": "Remove person {n}",
+    "day14": {
+      "legend": "Are you coming to the drinks at Grandma's on Friday 14 May?",
+      "yes": "Yes, lovely!",
+      "no": "No, sadly",
+      "maybe": "Not sure yet"
+    },
+    "day15": {
+      "legend": "Will you be there on Saturday 15 May?",
+      "yes": "Yes, of course!",
+      "no": "No, sadly not"
+    },
+    "stayLabel": "Accommodation wishes or questions",
+    "stayHint": "E.g. ‘we're still looking for something in Osijek’ or ‘we've sorted it ourselves’.",
+    "messageLabel": "Message for us",
+    "optional": "optional",
+    "submit": "Send",
+    "sending": "Sending…",
+    "thanksTitle": "Thank you!",
+    "thanksText": "We've received your RSVP. Any questions? Email us at {email}.",
+    "error": "Something went wrong while sending. Please try again or send us a WhatsApp message.",
+    "notReady": "[TODO: connect Google Form]",
+    "emailMissing": "[TODO: email address for questions]"
+  },
+
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Practical info",
+    "items": {
+      "dress": {
+        "q": "What should I wear?",
+        "a": "We'd love it if you wore something colourful and festive: think a dress, jumpsuit, suit or smart trousers. But most importantly, wear something you feel good in!"
+      },
+      "weather": {
+        "q": "What will the weather be like?",
+        "a": "In mid-May Osijek usually has lovely spring weather: around 22 °C during the day, cooling down to about 11–12 °C in the evening. Showers are not unusual (on average around 12 rainy days in May).\n\nTip: bring a jacket, blazer, cardigan or a nice shawl for the evening. There's gravel on the grounds, so shoes with a sturdy heel will be much more comfortable than stilettos."
+      },
+      "kids": {
+        "q": "Are children welcome?",
+        "a": "Yes, children are very welcome! Sign them up through the [RSVP form](#rsvp) and don't forget to tell us their dietary needs."
+      },
+      "plusOne": {
+        "q": "Can I bring someone?",
+        "a": "Everyone is invited personally: the names on your invitation are the people we're expecting. Not sure about something? Just send us a message first."
+      },
+      "deadline": {
+        "q": "When do I need to RSVP?",
+        "a": "By 1 February 2027, through the [RSVP form](#rsvp)."
+      },
+      "money": {
+        "q": "Money and cards",
+        "a": "Croatia uses the euro. You can often pay by card in cafés and restaurants, but not everywhere yet. Bring some cash just in case if you're going out for a drink or a bite."
+      },
+      "language": {
+        "q": "What language will be spoken?",
+        "a": "During the day we'll mostly speak English, but some speeches will be in Dutch or Croatian. We'll translate some texts into three languages and put them in a wedding booklet, so everyone can read along in the language they prefer."
+      },
+      "gift": {
+        "q": "Gift ideas",
+        "a": "The fact that you're travelling so far to celebrate with us is honestly the best gift. Still want to give something? We're saving up for our honeymoon in Mongolia, so a contribution to that is always welcome. [TODO: how to contribute]"
+      },
+      "food": {
+        "q": "Food and dietary needs",
+        "a": "We'd love to introduce you to as much Croatian food as possible. Just so you know: generally a lot of meat and fish is served. You can let us know about allergies and dietary needs through the [RSVP form](#rsvp)."
+      },
+      "photos": {
+        "q": "Photos and social media",
+        "a": "There will be a professional photographer during the day, so feel free to leave your phone in your bag and enjoy the moment. During dinner and the party, go wild with your phone or camera. There will also be cameras for everyone to use for fun (group) photos."
+      },
+      "ride": {
+        "q": "How do I get back at night?",
+        "a": "Enjoy the drinks, but don't take any risks driving back. Uber and taxis are easy to get in Osijek and not expensive. You can leave your car on the grounds and pick it up the next day if needed."
+      },
+      "holiday": {
+        "q": "Make a holiday of it?",
+        "a": "Great idea, we really recommend it! For example from Thursday 6 May (Ascension Day) to Monday 17 May (Whit Monday). A few tips:\n\n- **Zagreb**, the capital: historic buildings, museums and local restaurants\n- **Plitvice Lakes National Park**: beautiful walks past waterfalls, rivers and cliffs\n- **Slunj/Rastoke**: a lovely authentic village close to Plitvice\n- **Zadar**, about a 3-hour drive from Zagreb Airport: an old town by the sea with Roman ruins, the famous Sea Organ and breathtaking sunsets\n- the island of **Krk**\n- a little road trip through **Istria**\n- **Pula**, with its Roman amphitheatre"
+      }
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Questions?",
+    "title": "Contact",
+    "intro": "Feel free to send us a WhatsApp message. You already have our number: this link reached you through WhatsApp too.",
+    "emailNote": "After you RSVP you'll also get an email address for any further questions.",
+    "languagesLabel": "Speaks",
+    "channel": "WhatsApp",
+    "roles": {
+      "bride": "Bride",
+      "groom": "Groom",
+      "local": "Local contact",
+      "english": "[TODO: role]"
+    },
+    "nameTodo": "[TODO: name]"
+  },
+
+  "footer": {
+    "line": "See you in Bilje!",
+    "backToTop": "Back to top"
+  },
+
+  "links": {
+    "rentalcars": "https://www.rentalcars.com/en/airport/hr/zag/",
+    "flightsLang": "en"
   },
 
   "root": {

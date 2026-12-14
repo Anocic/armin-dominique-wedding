@@ -1,5 +1,5 @@
 {
-  "_note": "Taal: nl (brontaal). Alle zichtbare tekst van de site staat hier. Tekst tussen [TODO: ...] verschijnt als gele markering op de site.",
+  "_note": "Taal: nl (brontaal). Alle zichtbare tekst van de site staat hier. Tekst tussen [TODO: ...] verschijnt als gele markering op de site. Opmaak: **vet**, _cursief_, [link](https://...), lijstjes met '- ' en een lege regel (\\n\\n) voor een nieuwe alinea.",
   "langName": "Nederlands",
   "locale": "nl-NL",
   "ogLocale": "nl_NL",
@@ -19,7 +19,13 @@
   },
 
   "nav": {
-    "program": "Programma"
+    "story": "Ons verhaal",
+    "program": "Programma",
+    "location": "Locatie",
+    "travel": "Reizen & slapen",
+    "rsvp": "RSVP",
+    "faq": "Praktisch",
+    "contact": "Contact"
   },
 
   "hero": {
@@ -33,7 +39,42 @@
       "today": "Vandaag is het zover!",
       "past": "Bedankt dat je erbij was!"
     },
-    "cta": "Bekijk het programma"
+    "cta": "Bekijk het programma",
+    "ctaRsvp": "Laat weten of je komt"
+  },
+
+  "welcome": {
+    "title": "Hallo vrienden en familie!",
+    "text": "Op deze site vind je alle praktische informatie over ons bruiloftsfeest. Met de tijd komt er nieuwe informatie bij. Wil je op de hoogte blijven? Meld je dan aan voor de mail-update, dan krijg je een mailtje bij elke belangrijke update van de site.",
+    "button": "Hou me op de hoogte",
+    "privacy": "We gebruiken je e-mailadres alleen voor updates over de bruiloft. Afmelden kan altijd.",
+    "notReady": "[TODO: Brevo-aanmeldformulier koppelen]"
+  },
+
+  "story": {
+    "eyebrow": "Over ons",
+    "title": "Ons verhaal",
+    "met": {
+      "title": "Hoe we elkaar ontmoetten",
+      "text": "Poh, we kennen elkaar van de studie. Als kleine mensjes van 18 kwamen we elkaar al tegen, maar pas toen we 21 waren hadden we elkaar écht door."
+    },
+    "proposal": {
+      "title": "Het aanzoek",
+      "text": "Ergens boven op een klif in Portugal, omringd door vrienden."
+    },
+    "croatia": {
+      "title": "Waarom Kroatië?",
+      "text": "Armin komt uit Kroatië: hij is geboren in Osijek. Zijn moeders kant komt uit Bosnië, uit de regio rond Sarajevo. Zijn hele leven gaat hij al elk jaar terug om familie op te zoeken. We vieren het feest daar niet alleen om het Armins familie makkelijker te maken, maar ook omdat het de perfecte kans is om onze vrienden kennis te laten maken met de Kroatische en Bosnische cultuur. Een unieke samenkomst van familie en vrienden."
+    },
+    "message": {
+      "title": "Nog één ding",
+      "text": "Niet plassen op het gras."
+    },
+    "photos": {
+      "beforeWeKnew": "Een bizarre foto, jaren voordat we elkaar echt leerden kennen",
+      "aus": "In Australië met twee gekke beesten en een kangoeroe",
+      "hands": "Onze handen, allebei met een verlovingsring"
+    }
   },
 
   "program": {
@@ -87,6 +128,182 @@
         }
       }
     }
+  },
+
+  "location": {
+    "eyebrow": "Waar",
+    "title": "Locatie",
+    "intro": "Het feest is op zaterdag en zondag bij Drvena Bajka (letterlijk: ‘houten sprookje’) in Bilje, een dorpje net buiten Osijek.",
+    "venueWhen": "15 & 16 mei",
+    "grandmaWhen": "14 mei",
+    "fromCity": "Vanuit het centrum van Osijek ben je er in zo'n 15 minuten met de auto.",
+    "website": "Website van Drvena Bajka"
+  },
+
+  "travel": {
+    "eyebrow": "Hoe kom je er",
+    "title": "Reizen & slapen",
+    "intro": "De bruiloft is bij Osijek in Kroatië. Voor een groot deel van jullie is dat flink reizen. Vanuit Nederland zijn er twee opties:",
+    "drive": {
+      "title": "De authentieke ervaring: rijden",
+      "text": "Rijd zo'n 1.600 km naar Osijek, zoals Armin dat elke zomervakantie deed met Sander en zijn ouders."
+    },
+    "fly": {
+      "title": "De snelle manier: vliegen",
+      "text": "Vliegen naar Zagreb is het handigst, maar Budapest kan ook. Je kunt vliegen vanaf Schiphol, Eindhoven en Weeze. Weeze ligt net over de grens in Duitsland, vlak bij Arnhem. Vanaf daar vlieg je met Ryanair, meestal heel goedkoop, maar lees wel de kleine lettertjes, anders ben je een nier kwijt. Parkeren plus vliegen vanaf Weeze is vaak goedkoper dan een retourtje vanaf Schiphol.",
+      "searchTitle": "Vluchten zoeken (13 t/m 17 mei)",
+      "osijek": "Osijek heeft zelf ook een klein vliegveld, op zo'n 25 minuten van de locatie. Er zijn alleen weinig verbindingen (bijvoorbeeld via München), dus kijk gerust, maar reken er niet op.",
+      "osijekLink": "Osijek Airport"
+    },
+    "car": {
+      "title": "Huurauto",
+      "text": "Huurauto's zijn heel goedkoop in Kroatië: gemiddeld ben je 1 tot 2 tientjes per dag kwijt.",
+      "link": "Huurauto's op Zagreb Airport"
+    },
+    "routes": {
+      "title": "Reistijden",
+      "note": "Ongeveer, zonder pauzes of files.",
+      "format": "± {km} km · ± {h} uur rijden",
+      "mapLink": "Route",
+      "utr": "Utrecht → Osijek",
+      "zag": "Zagreb Airport → Bilje",
+      "bud": "Budapest Airport → Bilje"
+    },
+    "stay": {
+      "title": "Overnachten",
+      "intro": "We raden aan om in Osijek een hotel of appartement te huren. Drie goede opties:",
+      "mapLink": "Bekijk op de kaart",
+      "options": {
+        "tvrda": {
+          "title": "Tvrđa, het oude centrum",
+          "text": "De leukste en mooiste plek, overdag én 's avonds: het oude universiteitscentrum rond Trg Svetog Trojstva. Vanaf daar is het zo'n 6 km rijden naar de locatie."
+        },
+        "centre": {
+          "title": "Centrum van Osijek",
+          "text": "Er zijn veel opties in de rest van Osijek. Kijk dan vooral rond het centrum (Trg Ante Starčevića) en let erop of je daar gratis kunt parkeren."
+        },
+        "bilje": {
+          "title": "Bilje",
+          "text": "Je kunt ook overnachten in Bilje, het dorpje waar de locatie is. Lekker rustig, en vlak bij het prachtige natuurpark Kopački rit."
+        }
+      }
+    }
+  },
+
+  "rsvp": {
+    "eyebrow": "Uiterlijk 1 februari 2027",
+    "title": "RSVP",
+    "intro": "Laat je ons uiterlijk 1 februari 2027 weten of je erbij bent? Je kunt iedereen van jouw uitnodiging in één keer aanmelden, kinderen ook.",
+    "peopleLegend": "Wie komen er?",
+    "person": "Persoon {n}",
+    "nameLabel": "Naam",
+    "dietLabel": "Dieetwensen of allergieën",
+    "dietPlaceholder": "Bijv. vegetarisch, geen noten",
+    "addPerson": "Nog iemand toevoegen",
+    "removePerson": "Verwijder persoon {n}",
+    "day14": {
+      "legend": "Kom je op vrijdag 14 mei naar de borrel bij oma?",
+      "yes": "Ja, gezellig!",
+      "no": "Nee, helaas",
+      "maybe": "Weet ik nog niet"
+    },
+    "day15": {
+      "legend": "Ben je erbij op zaterdag 15 mei?",
+      "yes": "Ja, natuurlijk!",
+      "no": "Nee, helaas niet"
+    },
+    "stayLabel": "Wensen of vragen over overnachten",
+    "stayHint": "Bijv. ‘we zoeken nog iets in Osijek’ of ‘we regelen het zelf’.",
+    "messageLabel": "Bericht voor ons",
+    "optional": "optioneel",
+    "submit": "Versturen",
+    "sending": "Versturen…",
+    "thanksTitle": "Dankjewel!",
+    "thanksText": "We hebben je aanmelding ontvangen. Nog vragen? Mail ons op {email}.",
+    "error": "Er ging iets mis bij het versturen. Probeer het nog eens of stuur ons een appje.",
+    "notReady": "[TODO: Google Form koppelen]",
+    "emailMissing": "[TODO: e-mailadres voor vragen]"
+  },
+
+  "faq": {
+    "eyebrow": "Goed om te weten",
+    "title": "Praktische info",
+    "items": {
+      "dress": {
+        "q": "Wat trek ik aan?",
+        "a": "We vinden het leuk als je iets kleurrijks en feestelijks aantrekt: denk aan een jurk, jumpsuit, pak of pantalon. Maar het belangrijkste is dat je iets draagt waarin je je goed voelt!"
+      },
+      "weather": {
+        "q": "Wat voor weer kan ik verwachten?",
+        "a": "Half mei is het in Osijek meestal lekker lenteweer: overdag rond de 22 °C, en 's avonds koelt het af naar zo'n 11–12 °C. Er valt geregeld een bui (gemiddeld zo'n 12 regendagen in mei).\n\nTip: neem voor de avond een colbert, blazer, vest of mooie omslagdoek mee. Op het terrein ligt grind, dus schoenen met een stevige hak lopen een stuk fijner dan naaldhakken."
+      },
+      "kids": {
+        "q": "Zijn kinderen welkom?",
+        "a": "Ja, kinderen zijn zeker welkom! Meld ze aan via het [RSVP-formulier](#rsvp) en vergeet niet hun dieetwensen door te geven."
+      },
+      "plusOne": {
+        "q": "Mag ik iemand meenemen?",
+        "a": "Iedereen is persoonlijk uitgenodigd: de namen op je uitnodiging zijn de mensen die we verwachten. Twijfel je ergens over? Stuur ons dan eerst even een berichtje."
+      },
+      "deadline": {
+        "q": "Wanneer moet ik laten weten of ik kom?",
+        "a": "Uiterlijk 1 februari 2027, via het [RSVP-formulier](#rsvp)."
+      },
+      "money": {
+        "q": "Betalen en pinnen",
+        "a": "Kroatië gebruikt de euro. Pinnen kan vaak bij cafés en restaurants, maar nog niet overal. Neem voor de zekerheid wat contant geld mee als je ergens een drankje of hapje gaat doen."
+      },
+      "language": {
+        "q": "Welke taal wordt er gesproken?",
+        "a": "De voertaal tijdens de dag is vooral Engels, maar een aantal speeches is in het Nederlands of Kroatisch. We vertalen een aantal teksten in drie talen en zetten ze in een bruiloftsboekje, zodat iedereen kan meelezen in de taal die het fijnst leest."
+      },
+      "gift": {
+        "q": "Cadeautip",
+        "a": "Dat jullie zo ver willen reizen om dit met ons te vieren, is eigenlijk al het mooiste cadeau. Wil je toch iets geven? We sparen voor onze huwelijksreis naar Mongolië, dus een bijdrage daaraan is altijd welkom. [TODO: hoe je kunt bijdragen]"
+      },
+      "food": {
+        "q": "Eten en dieetwensen",
+        "a": "We willen jullie zoveel mogelijk laten kennismaken met de Kroatische keuken. Let wel op: er wordt over het algemeen veel vlees en vis geserveerd. Allergieën en dieetwensen kun je doorgeven via het [RSVP-formulier](#rsvp)."
+      },
+      "photos": {
+        "q": "Foto's en social media",
+        "a": "Overdag is er een professionele fotograaf. Laat je telefoon dus lekker in je tas en geniet van het moment. Tijdens het diner en het feest mag je los met je telefoon of camera. Er liggen ook camera's klaar voor iedereen om leuke (groeps)foto's te maken."
+      },
+      "ride": {
+        "q": "Hoe kom ik 's avonds terug?",
+        "a": "Geniet van de drankjes, maar neem geen risico met terugrijden. Uber en taxi's zijn in Osijek goed te krijgen en niet duur. Je auto kun je eventueel op het terrein laten staan en de volgende dag ophalen."
+      },
+      "holiday": {
+        "q": "Er een vakantie van maken?",
+        "a": "Geweldig, dat raden we echt aan! Bijvoorbeeld van donderdag 6 mei (Hemelvaartsdag) tot en met maandag 17 mei (Tweede Pinksterdag). Een paar tips:\n\n- **Zagreb**, de hoofdstad: historische gebouwen, musea en lokale restaurants\n- **Nationaal Park Plitvicemeren**: prachtige wandelingen langs watervallen, rivieren en kliffen\n- **Slunj/Rastoke**: een prachtig authentiek dorpje vlak bij Plitvice\n- **Zadar**, zo'n 3 uur rijden vanaf Zagreb Airport: een oude stad aan zee met Romeinse ruïnes, het beroemde zeeorgel en zonsondergangen waar je stil van wordt\n- het eiland **Krk**\n- een kleine roadtrip door **Istrië**\n- **Pula**, met zijn Romeinse amfitheater"
+      }
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Vragen?",
+    "title": "Contact",
+    "intro": "Stuur ons gerust een appje. Ons nummer heb je al: via WhatsApp kreeg je ook deze link.",
+    "emailNote": "Na je RSVP krijg je ook een e-mailadres voor verdere vragen.",
+    "languagesLabel": "Spreekt",
+    "channel": "WhatsApp",
+    "roles": {
+      "bride": "Bruid",
+      "groom": "Bruidegom",
+      "local": "Lokaal aanspreekpunt",
+      "english": "[TODO: rol]"
+    },
+    "nameTodo": "[TODO: naam]"
+  },
+
+  "footer": {
+    "line": "Tot in Bilje!",
+    "backToTop": "Terug naar boven"
+  },
+
+  "links": {
+    "rentalcars": "https://www.rentalcars.com/nl/airport/hr/zag/",
+    "flightsLang": "nl"
   },
 
   "root": {

@@ -1,5 +1,5 @@
 {
-  "_note": "Jezik: hr (hrvatski) i bs (bosanski). Ova datoteka je hrvatska verzija. Blok \"bs\" na dnu sadrži samo riječi/rečenice koje se razlikuju u bosanskom; sve ostalo bosanska stranica preuzima odavde. Neka izvorni govornik provjeri tekst.",
+  "_note": "Jezik: hr (hrvatski) i bs (bosanski). Ova datoteka je hrvatska verzija. Blok \"bs\" na dnu sadrži samo riječi/rečenice koje se razlikuju u bosanskom; sve ostalo bosanska stranica preuzima odavde. Obraćanje: Vi. Neka izvorni govornik provjeri tekst.",
   "langName": "Hrvatski",
   "locale": "hr-HR",
   "ogLocale": "hr_HR",
@@ -19,7 +19,13 @@
   },
 
   "nav": {
-    "program": "Program"
+    "story": "Naša priča",
+    "program": "Program",
+    "location": "Lokacija",
+    "travel": "Put i smještaj",
+    "rsvp": "Potvrda dolaska",
+    "faq": "Praktično",
+    "contact": "Kontakt"
   },
 
   "hero": {
@@ -34,7 +40,42 @@
       "today": "Danas je taj dan!",
       "past": "Hvala što ste slavili s nama!"
     },
-    "cta": "Pogledajte program"
+    "cta": "Pogledajte program",
+    "ctaRsvp": "Potvrdite dolazak"
+  },
+
+  "welcome": {
+    "title": "Pozdrav, draga obitelji i prijatelji!",
+    "text": "Na ovoj stranici pronaći ćete sve praktične informacije o našoj svadbenoj proslavi. S vremenom ćemo dodavati nove informacije. Želite li biti u tijeku? Prijavite se za obavijesti e-poštom i dobit ćete poruku pri svakom važnom ažuriranju stranice.",
+    "button": "Obavijestite me",
+    "privacy": "Vašu adresu e-pošte koristimo samo za novosti o svadbi. Odjava je moguća u svakom trenutku.",
+    "notReady": "[TODO: povezati Brevo obrazac za prijavu]"
+  },
+
+  "story": {
+    "eyebrow": "O nama",
+    "title": "Naša priča",
+    "met": {
+      "title": "Kako smo se upoznali",
+      "text": "Poznajemo se sa studija. Kao mali ljudi od 18 godina već smo se sretali, ali tek kad smo imali 21 godinu, stvarno smo primijetili jedno drugo."
+    },
+    "proposal": {
+      "title": "Prosidba",
+      "text": "Negdje visoko na litici u Portugalu, okruženi prijateljima."
+    },
+    "croatia": {
+      "title": "Zašto Hrvatska?",
+      "text": "Armin je iz Hrvatske, rođen je u Osijeku. Majčina strana obitelji je iz Bosne, iz okolice Sarajeva. Cijeli život svake godine dolazi posjetiti obitelj. Proslavu ne održavamo ovdje samo da bismo Arminovoj obitelji olakšali dolazak, nego i zato što je to savršena prilika da naši prijatelji upoznaju hrvatsku i bosansku kulturu. Jedinstven susret obitelji i prijatelja."
+    },
+    "message": {
+      "title": "I još nešto",
+      "text": "Molimo, nemojte piškiti po travi."
+    },
+    "photos": {
+      "beforeWeKnew": "Bizarna fotografija, godinama prije nego što smo se stvarno upoznali",
+      "aus": "U Australiji: dvije lude zvjerke i jedan klokan",
+      "hands": "Naše ruke, obje sa zaručničkim prstenom"
+    }
   },
 
   "program": {
@@ -90,6 +131,182 @@
     }
   },
 
+  "location": {
+    "eyebrow": "Gdje",
+    "title": "Lokacija",
+    "intro": "U subotu i nedjelju slavimo u Drvenoj Bajci u Bilju, mjestu odmah pokraj Osijeka.",
+    "venueWhen": "15. i 16. svibnja",
+    "grandmaWhen": "14. svibnja",
+    "fromCity": "Iz centra Osijeka autom ste ondje za otprilike 15 minuta.",
+    "website": "Web-stranica Drvene Bajke"
+  },
+
+  "travel": {
+    "eyebrow": "Kako doći",
+    "title": "Put i smještaj",
+    "intro": "Svadba je kod Osijeka. Za mnoge goste iz Nizozemske to je dug put. Iz Nizozemske postoje dvije mogućnosti:",
+    "drive": {
+      "title": "Autentično iskustvo: autom",
+      "text": "Vozite oko 1.600 km do Osijeka, kao što je Armin svakog ljeta putovao sa Sanderom i roditeljima."
+    },
+    "fly": {
+      "title": "Brži način: avionom",
+      "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Nizozemske se leti iz Amsterdama (Schiphol), Eindhovena i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odande leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova, inače ćete ostati bez bubrega. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
+      "searchTitle": "Pretraži letove (13.–17. svibnja)",
+      "osijek": "I Osijek ima malu zračnu luku, otprilike 25 minuta od lokacije. Ima malo linija (npr. preko Münchena), pa slobodno provjerite, ali nemojte računati na to.",
+      "osijekLink": "Zračna luka Osijek"
+    },
+    "car": {
+      "title": "Najam automobila",
+      "text": "Najam automobila u Hrvatskoj vrlo je povoljan: u prosjeku 10 do 20 eura dnevno.",
+      "link": "Rent-a-car u Zračnoj luci Zagreb"
+    },
+    "routes": {
+      "title": "Vrijeme putovanja",
+      "note": "Okvirno, bez pauza i gužvi.",
+      "format": "± {km} km · ± {h} h vožnje",
+      "mapLink": "Ruta",
+      "utr": "Utrecht → Osijek",
+      "zag": "Zračna luka Zagreb → Bilje",
+      "bud": "Zračna luka Budimpešta → Bilje"
+    },
+    "stay": {
+      "title": "Smještaj",
+      "intro": "Preporučujemo hotel ili apartman u Osijeku. Tri dobre mogućnosti:",
+      "mapLink": "Pogledajte na karti",
+      "options": {
+        "tvrda": {
+          "title": "Tvrđa, stari dio grada",
+          "text": "Najljepši i najzanimljiviji dio grada, danju i navečer: stari sveučilišni centar oko Trga Svetog Trojstva. Odande je do lokacije oko 6 km vožnje."
+        },
+        "centre": {
+          "title": "Centar Osijeka",
+          "text": "U ostatku Osijeka ima puno mogućnosti. Najbolje gledajte oko centra (Trg Ante Starčevića) i provjerite možete li ondje besplatno parkirati."
+        },
+        "bilje": {
+          "title": "Bilje",
+          "text": "Možete prenoćiti i u Bilju, mjestu u kojem je lokacija. Mirno je i blizu prekrasnog parka prirode Kopački rit."
+        }
+      }
+    }
+  },
+
+  "rsvp": {
+    "eyebrow": "Najkasnije do 1. veljače 2027.",
+    "title": "Potvrda dolaska",
+    "intro": "Javite nam najkasnije do 1. veljače 2027. dolazite li. Možete prijaviti sve s Vaše pozivnice odjednom, i djecu.",
+    "peopleLegend": "Tko dolazi?",
+    "person": "Osoba {n}",
+    "nameLabel": "Ime i prezime",
+    "dietLabel": "Posebna prehrana ili alergije",
+    "dietPlaceholder": "npr. vegetarijanac, bez orašastih plodova",
+    "addPerson": "Dodaj još jednu osobu",
+    "removePerson": "Ukloni osobu {n}",
+    "day14": {
+      "legend": "Dolazite li u petak, 14. svibnja, na druženje kod bake?",
+      "yes": "Da, rado!",
+      "no": "Nažalost ne",
+      "maybe": "Još ne znam"
+    },
+    "day15": {
+      "legend": "Dolazite li u subotu, 15. svibnja?",
+      "yes": "Da, naravno!",
+      "no": "Nažalost ne"
+    },
+    "stayLabel": "Želje ili pitanja o smještaju",
+    "stayHint": "Npr. ‘još tražimo nešto u Osijeku’ ili ‘sve smo sami organizirali’.",
+    "messageLabel": "Poruka za nas",
+    "optional": "neobavezno",
+    "submit": "Pošalji",
+    "sending": "Šaljem…",
+    "thanksTitle": "Hvala!",
+    "thanksText": "Primili smo Vašu potvrdu. Imate li još pitanja? Pišite nam na {email}.",
+    "error": "Nešto je pošlo po zlu. Pokušajte ponovno ili nam pošaljite poruku na WhatsApp.",
+    "notReady": "[TODO: povezati Google obrazac]",
+    "emailMissing": "[TODO: adresa e-pošte za pitanja]"
+  },
+
+  "faq": {
+    "eyebrow": "Dobro je znati",
+    "title": "Praktične informacije",
+    "items": {
+      "dress": {
+        "q": "Što da obučem?",
+        "a": "Bilo bi nam drago da obučete nešto šareno i svečano: haljinu, kombinezon, odijelo ili hlače. Ali najvažnije nam je da nosite nešto u čemu se dobro osjećate!"
+      },
+      "weather": {
+        "q": "Kakvo je vrijeme sredinom svibnja?",
+        "a": "Sredinom svibnja u Osijeku je obično ugodno proljetno vrijeme: danju oko 22 °C, a navečer zahladi na 11–12 °C. Kiša nije rijetkost (u prosjeku dvanaestak kišnih dana u svibnju).\n\nSavjet: za večer ponesite sako, kardigan ili lijep šal. Na imanju ima šljunka, pa su cipele sa širom petom puno udobnije od tankih štikli."
+      },
+      "kids": {
+        "q": "Jesu li djeca dobrodošla?",
+        "a": "Da, djeca su itekako dobrodošla! Prijavite ih putem [obrasca za potvrdu dolaska](#rsvp) i ne zaboravite navesti njihovu posebnu prehranu."
+      },
+      "plusOne": {
+        "q": "Mogu li nekoga povesti?",
+        "a": "Svi su pozvani osobno: imena na Vašoj pozivnici su ljudi koje očekujemo. Niste sigurni? Prvo nam pošaljite poruku."
+      },
+      "deadline": {
+        "q": "Do kada trebam potvrditi dolazak?",
+        "a": "Najkasnije do 1. veljače 2027., putem [obrasca za potvrdu dolaska](#rsvp)."
+      },
+      "money": {
+        "q": "Novac i plaćanje karticom",
+        "a": "Hrvatska koristi euro. Karticom se često može platiti u kafićima i restoranima, ali još ne svugdje. Za svaki slučaj ponesite nešto gotovine."
+      },
+      "language": {
+        "q": "Koji se jezik govori?",
+        "a": "Tijekom dana uglavnom se govori engleski, ali neki govori bit će na nizozemskom ili hrvatskom. Neke tekstove prevest ćemo na tri jezika i staviti u svadbenu knjižicu, tako da ih svatko može pročitati na jeziku koji mu najviše odgovara."
+      },
+      "gift": {
+        "q": "Savjet za poklon",
+        "a": "Već to što putujete tako daleko da biste slavili s nama najljepši je poklon. Želite li ipak nešto pokloniti? Štedimo za medeni mjesec u Mongoliji, pa je svaki doprinos dobrodošao. [TODO: kako doprinijeti]"
+      },
+      "food": {
+        "q": "Hrana i posebna prehrana",
+        "a": "Želimo da što više uživate u hrvatskoj kuhinji. Imajte na umu da se općenito poslužuje puno mesa i ribe. Alergije i posebnu prehranu možete navesti u [obrascu za potvrdu dolaska](#rsvp)."
+      },
+      "photos": {
+        "q": "Fotografije i društvene mreže",
+        "a": "Danju je prisutan profesionalni fotograf, pa mobitel slobodno ostavite u torbi i uživajte u trenutku. Za vrijeme večere i zabave slobodno fotografirajte mobitelom ili fotoaparatom. Bit će i zajedničkih fotoaparata za zabavne (grupne) fotografije."
+      },
+      "ride": {
+        "q": "Kako ću se navečer vratiti?",
+        "a": "Uživajte u piću, ali ne riskirajte vožnju. Uber i taksi u Osijeku lako su dostupni i povoljni. Auto po potrebi možete ostaviti na imanju i pokupiti ga sutradan."
+      },
+      "holiday": {
+        "q": "Spojiti s godišnjim odmorom?",
+        "a": "Odlično, to Vam svakako preporučujemo! Na primjer od 6. do 17. svibnja. Nekoliko savjeta:\n\n- **Zagreb**, glavni grad: povijesne zgrade, muzeji i lokalni restorani\n- **Nacionalni park Plitvička jezera**: prekrasne šetnje uz slapove, rijeke i litice\n- **Slunj/Rastoke**: prekrasno autentično mjestašce blizu Plitvica\n- **Zadar**, oko 3 sata vožnje od Zračne luke Zagreb: stari grad na moru s rimskim ostacima, poznatim morskim orguljama i zalascima sunca od kojih zastaje dah\n- otok **Krk**\n- kratko putovanje automobilom po **Istri**\n- **Pula** sa svojim rimskim amfiteatrom"
+      }
+    }
+  },
+
+  "contact": {
+    "eyebrow": "Pitanja?",
+    "title": "Kontakt",
+    "intro": "Slobodno nam pošaljite poruku na WhatsApp. Naš broj već imate: i ovu poveznicu dobili ste putem WhatsAppa.",
+    "emailNote": "Nakon potvrde dolaska dobit ćete i adresu e-pošte za daljnja pitanja.",
+    "languagesLabel": "Govori",
+    "channel": "WhatsApp",
+    "roles": {
+      "bride": "Mladenka",
+      "groom": "Mladoženja",
+      "local": "Lokalna kontakt osoba",
+      "english": "[TODO: uloga]"
+    },
+    "nameTodo": "[TODO: ime]"
+  },
+
+  "footer": {
+    "line": "Vidimo se u Bilju!",
+    "backToTop": "Natrag na vrh"
+  },
+
+  "links": {
+    "rentalcars": "https://www.rentalcars.com/hr/airport/hr/zag/",
+    "flightsLang": "hr"
+  },
+
   "root": {
     "choose": "Odaberite jezik"
   },
@@ -106,15 +323,124 @@
       "menu": "Meni",
       "nav": "Glavni meni"
     },
+    "welcome": {
+      "title": "Pozdrav, draga porodico i prijatelji!",
+      "text": "Na ovoj stranici naći ćete sve praktične informacije o našem svadbenom slavlju. Vremenom ćemo dodavati nove informacije. Želite li biti u toku? Prijavite se za obavještenja putem e-maila i dobit ćete poruku pri svakom važnom ažuriranju stranice.",
+      "privacy": "Vašu e-mail adresu koristimo samo za novosti o svadbi. Odjava je moguća u svakom trenutku."
+    },
+    "story": {
+      "croatia": {
+        "text": "Armin je iz Hrvatske, rođen je u Osijeku. Majčina strana porodice je iz Bosne, iz okoline Sarajeva. Cijeli život svake godine dolazi u posjetu porodici. Slavlje ne održavamo ovdje samo da bismo Arminovoj porodici olakšali dolazak, nego i zato što je to savršena prilika da naši prijatelji upoznaju hrvatsku i bosansku kulturu. Jedinstven susret porodice i prijatelja."
+      },
+      "photos": {
+        "hands": "Naše ruke, obje s vjereničkim prstenom"
+      }
+    },
     "program": {
       "note": "Sva vremena su po lokalnom vremenu (CEST). Tačan program i vremena objavit ćemo uskoro.",
       "days": {
         "day1": {
-          "text": "Opušten početak na imanju Arminove nane. Ovdje je Armin kao dijete često boravio tokom posjeta porodici, a sada to mjesto možete vidjeti svojim očima. Popričajmo uz piće. Nije obavezno: ako ste već tu, slobodno svratite! A nana? Ona će biti presretna.",
           "name": "Druženje kod nane",
-          "place": "Kod Arminove nane"
+          "place": "Kod Arminove nane",
+          "text": "Opušten početak na imanju Arminove nane. Ovdje je Armin kao dijete često boravio tokom posjeta porodici, a sada to mjesto možete vidjeti svojim očima. Popričajmo uz piće. Nije obavezno: ako ste već tu, slobodno svratite! A nana? Ona će biti presretna."
         }
       }
+    },
+    "location": {
+      "intro": "U subotu i nedjelju slavimo u Drvenoj Bajci u Bilju, mjestu odmah pored Osijeka.",
+      "venueWhen": "15. i 16. maja",
+      "grandmaWhen": "14. maja",
+      "fromCity": "Iz centra Osijeka autom ste tamo za otprilike 15 minuta.",
+      "website": "Web stranica Drvene Bajke"
+    },
+    "travel": {
+      "intro": "Svadba je kod Osijeka. Za mnoge goste iz Holandije to je dug put. Iz Holandije postoje dvije mogućnosti:",
+      "fly": {
+        "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Holandije se leti iz Amsterdama (Schiphol), Eindhovena i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odatle leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova, inače ćete ostati bez bubrega. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
+        "searchTitle": "Pretraži letove (13.–17. maja)",
+        "osijek": "I Osijek ima mali aerodrom, otprilike 25 minuta od lokacije. Ima malo linija (npr. preko Minhena), pa slobodno provjerite, ali nemojte računati na to.",
+        "osijekLink": "Aerodrom Osijek"
+      },
+      "car": {
+        "title": "Rent-a-car",
+        "text": "Iznajmljivanje automobila u Hrvatskoj je vrlo povoljno: u prosjeku 10 do 20 eura dnevno.",
+        "link": "Rent-a-car na aerodromu Zagreb"
+      },
+      "routes": {
+        "zag": "Aerodrom Zagreb → Bilje",
+        "bud": "Aerodrom Budimpešta → Bilje"
+      },
+      "stay": {
+        "mapLink": "Pogledajte na mapi",
+        "options": {
+          "tvrda": {
+            "text": "Najljepši i najzanimljiviji dio grada, danju i uveče: stari univerzitetski centar oko Trga Svetog Trojstva. Odatle je do lokacije oko 6 km vožnje."
+          },
+          "centre": {
+            "text": "U ostatku Osijeka ima puno mogućnosti. Najbolje gledajte oko centra (Trg Ante Starčevića) i provjerite da li tamo možete besplatno parkirati."
+          }
+        }
+      }
+    },
+    "rsvp": {
+      "eyebrow": "Najkasnije do 1. februara 2027.",
+      "intro": "Javite nam najkasnije do 1. februara 2027. da li dolazite. Možete prijaviti sve s Vaše pozivnice odjednom, i djecu.",
+      "peopleLegend": "Ko dolazi?",
+      "dietLabel": "Posebna ishrana ili alergije",
+      "day14": {
+        "legend": "Dolazite li u petak, 14. maja, na druženje kod nane?"
+      },
+      "day15": {
+        "legend": "Dolazite li u subotu, 15. maja?"
+      },
+      "stayHint": "Npr. ‘još tražimo nešto u Osijeku’ ili ‘sve smo sami organizovali’.",
+      "error": "Nešto je pošlo po zlu. Pokušajte ponovo ili nam pošaljite poruku na WhatsApp.",
+      "emailMissing": "[TODO: e-mail adresa za pitanja]"
+    },
+    "faq": {
+      "items": {
+        "dress": {
+          "q": "Šta da obučem?",
+          "a": "Bilo bi nam drago da obučete nešto šareno i svečano: haljinu, kombinezon, odijelo ili pantalone. Ali najvažnije nam je da nosite nešto u čemu se dobro osjećate!"
+        },
+        "weather": {
+          "q": "Kakvo je vrijeme sredinom maja?",
+          "a": "Sredinom maja u Osijeku je obično ugodno proljetno vrijeme: danju oko 22 °C, a uveče zahladi na 11–12 °C. Kiša nije rijetkost (u prosjeku dvanaestak kišnih dana u maju).\n\nSavjet: za večer ponesite sako, kardigan ili lijep šal. Na imanju ima šljunka, pa su cipele sa širom petom mnogo udobnije od tankih štikli."
+        },
+        "kids": {
+          "a": "Da, djeca su itekako dobrodošla! Prijavite ih putem [obrasca za potvrdu dolaska](#rsvp) i ne zaboravite navesti njihovu posebnu ishranu."
+        },
+        "deadline": {
+          "a": "Najkasnije do 1. februara 2027., putem [obrasca za potvrdu dolaska](#rsvp)."
+        },
+        "language": {
+          "a": "Tokom dana uglavnom se govori engleski, ali neki govori bit će na holandskom ili hrvatskom. Neke tekstove prevest ćemo na tri jezika i staviti u svadbenu knjižicu, tako da ih svako može pročitati na jeziku koji mu najviše odgovara."
+        },
+        "food": {
+          "q": "Hrana i posebna ishrana",
+          "a": "Želimo da što više uživate u hrvatskoj kuhinji. Imajte na umu da se uopšte služi puno mesa i ribe. Alergije i posebnu ishranu možete navesti u [obrascu za potvrdu dolaska](#rsvp)."
+        },
+        "photos": {
+          "a": "Tokom dana prisutan je profesionalni fotograf, pa mobitel slobodno ostavite u torbi i uživajte u trenutku. Za vrijeme večere i zabave slobodno fotografišite mobitelom ili fotoaparatom. Bit će i zajedničkih fotoaparata za zabavne (grupne) fotografije."
+        },
+        "ride": {
+          "q": "Kako ću se uveče vratiti?",
+          "a": "Uživajte u piću, ali ne rizikujte vožnju. Uber i taksi u Osijeku su lako dostupni i povoljni. Auto po potrebi možete ostaviti na imanju i pokupiti ga sutradan."
+        },
+        "holiday": {
+          "a": "Odlično, to Vam svakako preporučujemo! Na primjer od 6. do 17. maja. Nekoliko savjeta:\n\n- **Zagreb**, glavni grad: historijske zgrade, muzeji i lokalni restorani\n- **Nacionalni park Plitvička jezera**: prekrasne šetnje uz vodopade, rijeke i litice\n- **Slunj/Rastoke**: prekrasno autentično mjestašce blizu Plitvica\n- **Zadar**, oko 3 sata vožnje od aerodroma Zagreb: stari grad na moru s rimskim ostacima, poznatim morskim orguljama i zalascima sunca od kojih zastaje dah\n- ostrvo **Krk**\n- kratko putovanje automobilom po **Istri**\n- **Pula** sa svojim rimskim amfiteatrom"
+        }
+      }
+    },
+    "contact": {
+      "intro": "Slobodno nam pošaljite poruku na WhatsApp. Naš broj već imate: i ovaj link ste dobili putem WhatsAppa.",
+      "emailNote": "Nakon potvrde dolaska dobit ćete i e-mail adresu za dalja pitanja."
+    },
+    "footer": {
+      "backToTop": "Nazad na vrh"
+    },
+    "links": {
+      "flightsLang": "bs"
     }
   }
 }

@@ -50,6 +50,14 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value));
 
+  // 1600 -> "1.600" (nl/hr/bs) or "1,600" (en)
+  eleventyConfig.addFilter("num", (value, locale) => new Intl.NumberFormat(locale).format(value));
+
+  // ["hr", "bs"] -> "Hrvatski / Bosanski" (names come from the i18n files)
+  eleventyConfig.addFilter("langNames", (codes, languages) =>
+    codes.map((code) => languages.find((l) => l.code === code)?.t.langName ?? code).join(" / ")
+  );
+
   // Responsive <picture> with AVIF/WebP/JPEG. Use eager + fetchpriority for the hero.
   eleventyConfig.addAsyncShortcode("image", async (src, alt, sizes = "100vw", eager = false) => {
     const metadata = await optimizeImage(src);

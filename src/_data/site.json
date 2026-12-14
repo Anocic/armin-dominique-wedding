@@ -8,8 +8,66 @@
   "timezoneOffset": "+02:00",
   "heroPhoto": "assets/photos/bazen.jpg",
 
-  "_sections": "Sections shown in the menu, in page order. Add a section here once it exists.",
-  "sections": ["program"],
+  "_sections": "Sections shown in the menu, in page order.",
+  "sections": ["story", "program", "location", "travel", "rsvp", "faq", "contact"],
+
+  "_brevo": "Paste the URL of your Brevo hosted sign-up form here (Brevo > Contacts > Forms > Share > link). Empty = button shows a TODO.",
+  "brevoFormUrl": "",
+
+  "_rsvp": "Google Form: see README > RSVP. formId is the long id in the form's public URL (…/forms/d/e/<formId>/viewform). Fields are the entry.<number> ids. contactEmail is shown to guests after they RSVP.",
+  "rsvp": {
+    "formId": "",
+    "contactEmail": "",
+    "fields": {
+      "names": "",
+      "day14": "",
+      "day15": "",
+      "diets": "",
+      "stay": "",
+      "message": "",
+      "language": ""
+    }
+  },
+
+  "storyPhotos": [
+    { "src": "assets/photos/before-we-knew.jpg", "caption": "beforeWeKnew" },
+    { "src": "assets/photos/wild-in-aus.jpg", "caption": "aus", "position": "50% 30%" },
+    { "src": "assets/photos/engagement-day.jpg", "caption": "hands" }
+  ],
+
+  "routes": [
+    { "id": "utr", "origin": "Utrecht", "destination": "Trg Ante Starčevića, Osijek", "km": 1600, "hours": 15 },
+    { "id": "zag", "origin": "Zagreb Airport", "destination": "Vinogradska 6G, 31327 Bilje", "km": 290, "hours": 3 },
+    { "id": "bud", "origin": "Budapest Airport", "destination": "Vinogradska 6G, 31327 Bilje", "km": 270, "hours": 3 }
+  ],
+
+  "flights": {
+    "out": "2027-05-13",
+    "back": "2027-05-17",
+    "routes": [
+      { "from": "AMS", "fromName": "Schiphol", "to": "ZAG", "toName": "Zagreb" },
+      { "from": "AMS", "fromName": "Schiphol", "to": "BUD", "toName": "Budapest" },
+      { "from": "EIN", "fromName": "Eindhoven", "to": "ZAG", "toName": "Zagreb" },
+      { "from": "NRN", "fromName": "Weeze", "to": "ZAG", "toName": "Zagreb" }
+    ]
+  },
+  "osijekAirport": "https://osijek-airport.hr/",
+
+  "stays": [
+    { "id": "tvrda", "query": "Trg Svetog Trojstva, Osijek" },
+    { "id": "centre", "query": "Trg Ante Starčevića, Osijek" },
+    { "id": "bilje", "query": "Bilje, Croatia" }
+  ],
+
+  "faqOrder": ["dress", "weather", "kids", "plusOne", "deadline", "food", "money", "language", "photos", "ride", "gift", "holiday"],
+
+  "_contacts": "No phone numbers here (public repo). langs = which site languages this person is the contact for.",
+  "contacts": [
+    { "id": "dominique", "name": "Dominique", "role": "bride", "langs": ["nl"] },
+    { "id": "armin", "name": "Armin", "role": "groom", "langs": ["hr", "bs"] },
+    { "id": "local", "name": "", "role": "local", "langs": ["hr", "bs"] },
+    { "id": "english", "name": "", "role": "english", "langs": ["en"] }
+  ],
 
   "locations": {
     "grandma": {
