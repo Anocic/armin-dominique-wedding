@@ -15,20 +15,20 @@
 
   "_rsvp": "Google Form: see README > RSVP. formId is the long id in the form's public URL (…/forms/d/e/<formId>/viewform). Fields are the entry.<number> ids. contactEmail is shown to guests after they RSVP.",
   "rsvp": {
-    "formId": "",
-    "contactEmail": "",
+    "formId": "1FAIpQLSdsD48Vny6Tm50XcUqRINb21XexSn7w-N25etPXynyA_Uagsg",
+    "contactEmail": "arminanocic@gmail.com",
     "fields": {
-      "names": "",
-      "day14": "",
-      "day15": "",
-      "diets": "",
-      "travel": "",
-      "rideshare": "",
-      "accommodation": "",
-      "stay": "",
-      "accessibility": "",
-      "message": "",
-      "language": ""
+      "names":          "entry.1624966893",
+      "day14":          "entry.414939582",
+      "day15":          "entry.1289953485",
+      "diets":          "entry.223895119",
+      "travel":         "entry.712483536",
+      "rideshare":      "entry.341226417",
+      "accommodation":  "entry.1009252449",
+      "stay":           "entry.995038735",
+      "accessibility":  "entry.91799235",
+      "message":        "entry.1869210020",
+      "language":       "entry.338501961"
     }
   },
 
