@@ -18,7 +18,7 @@
     </header>
 
     {#- Contacts for the current language first. -#}
-    <ul class="cards cards--4 contact-list" role="list">
+    <ul class="cards cards--2 contact-list" role="list">
       {%- for c in site.contacts %}{% if lang.code in c.langs %}{{ contactCard(c, true, t, languages) }}{% endif %}{% endfor %}
       {%- for c in site.contacts %}{% if not (lang.code in c.langs) %}{{ contactCard(c, false, t, languages) }}{% endif %}{% endfor %}
     </ul>

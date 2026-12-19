@@ -6,7 +6,7 @@
   "country": "Hrvatska",
 
   "meta": {
-    "title": "Dominique & Armin · 14.–16. svibnja 2027.",
+    "title": "Armin & Dominique · 14.–16. svibnja 2027.",
     "description": "Sve o našoj svadbenoj proslavi kod Osijeka: program, lokacija, putovanje i potvrda dolaska."
   },
 
@@ -46,10 +46,7 @@
 
   "welcome": {
     "title": "Pozdrav, draga obitelji i prijatelji!",
-    "text": "Na ovoj stranici pronaći ćete sve praktične informacije o našoj svadbenoj proslavi. S vremenom ćemo dodavati nove informacije. Želite li biti u tijeku? Prijavite se za obavijesti e-poštom i dobit ćete poruku pri svakom važnom ažuriranju stranice.",
-    "button": "Obavijestite me",
-    "privacy": "Vašu adresu e-pošte koristimo samo za novosti o svadbi. Odjava je moguća u svakom trenutku.",
-    "notReady": "[TODO: povezati Brevo obrazac za prijavu]"
+    "text": "Na ovoj stranici pronaći ćete sve praktične informacije o našoj svadbenoj proslavi. S vremenom ćemo dodavati nove informacije, pa svratite tu i tamo ponovno."
   },
 
   "story": {
@@ -57,15 +54,19 @@
     "title": "Naša priča",
     "met": {
       "title": "Kako smo se upoznali",
-      "text": "Poznajemo se sa studija. Kao mali ljudi od 18 godina već smo se sretali, ali tek kad smo imali 21 godinu, stvarno smo primijetili jedno drugo."
+      "text": "Poznajemo se sa studija: oboje smo studirali biomedicinske znanosti u Utrechtu. Kao mali ljudi od 18 godina već smo se sretali na predavanjima i brojnim studentskim aktivnostima, ali tek kad smo imali 21 godinu, stvarno smo primijetili jedno drugo. Zapravo smo bili cimeri prije nego što smo postali par: živjeli smo u istoj studentskoj kući s još osmero dragih ljudi."
+    },
+    "relationship": {
+      "title": "Zajedno od 2015.",
+      "text": "Prvog svibnja 2015. postali smo par i otada se već toliko toga dogodilo: putovanja po svijetu, festivali, studiranje u Australiji, zajednički život, udomljavanje mačke od 17 godina, putovanja automobilom, kupnja kuće, božićne tradicije, kućne zabave, udomljavanje dvaju mačića, završena utrka s preprekama (Gymrace)… Puno se toga dogodi u više od 11 godina."
     },
     "proposal": {
       "title": "Prosidba",
-      "text": "Negdje visoko na litici u Portugalu, okruženi prijateljima."
+      "text": "Pri zalasku sunca, visoko na litici na portugalskoj obali, okruženi prijateljima. Bilo je to veliko iznenađenje nakon dugog obilaska barova, a poslije smo to veliko proslavili."
     },
     "croatia": {
-      "title": "Zašto Hrvatska?",
-      "text": "Armin je iz Hrvatske, rođen je u Osijeku. Majčina strana obitelji je iz Bosne, iz okolice Sarajeva. Cijeli život svake godine dolazi posjetiti obitelj. Proslavu ne održavamo ovdje samo da bismo Arminovoj obitelji olakšali dolazak, nego i zato što je to savršena prilika da naši prijatelji upoznaju hrvatsku i bosansku kulturu. Jedinstven susret obitelji i prijatelja."
+      "title": "Svadba u Hrvatskoj",
+      "text": "Zašto svadba u Hrvatskoj? Armin je ondje rođen, u Osijeku. Majčina strana obitelji je iz Bosne, iz okolice Sarajeva, a on cijeli život svake godine dolazi posjetiti obitelj. Proslavu ne održavamo ovdje samo da bismo Arminovoj obitelji olakšali dolazak, nego i zato što je to savršena prilika da našoj nizozemskoj obitelji i prijateljima pokažemo hrvatsku i bosansku kulturu. Jedinstven susret obitelji i prijatelja.\n\nAko možete, preporučujemo Vam da u Hrvatskoj ostanete dulje od tri dana proslave. Izdvojili smo nekoliko [mjesta koja možete posjetiti automobilom](#faq-holiday)."
     },
     "message": {
       "title": "I još nešto",
@@ -73,7 +74,9 @@
     },
     "photos": {
       "beforeWeKnew": "Bizarna fotografija, godinama prije nego što smo se stvarno upoznali",
+      "gekkenhuis": "Božićna večera s Gekk'nhuisom, našom studentskom kućom",
       "aus": "U Australiji: dvije lude zvjerke i jedan klokan",
+      "obi": "Jedini i neponovljivi Obi",
       "hands": "Naše ruke, obje sa zaručničkim prstenom"
     }
   },
@@ -102,7 +105,7 @@
         "short": "Svadba",
         "name": "Svadbena proslava",
         "tag": "Glavni događaj",
-        "text": "Dobra hrana, piće, aktivnosti i ceremonija na kojoj ćemo razmijeniti zavjete. Službeni dio već smo obavili u općini, pa ovaj put nema matičara: samo mi, Vi i velika proslava.",
+        "text": "Dobra hrana, piće i ceremonija na kojoj ćemo razmijeniti zavjete. Službeni dio već smo obavili u općini, pa ovaj put nema matičara: samo mi, Vi i velika proslava.",
         "place": "Drvena Bajka",
         "parking": "Besplatan na imanju (šljunak)",
         "items": {
@@ -116,7 +119,7 @@
         }
       },
       "day3": {
-        "short": "Pool party",
+        "short": "After uz bazen",
         "name": "Hangover Pool Party",
         "tag": "Za mamurne",
         "text": "Na imanju se nalaze dvije kućice i bazen. Mi ćemo tamo prespavati sa svadbenom ekipom. Prijatelji su dobrodošli svratiti: na priču, piće, roštilj i kupanje u bazenu, dok se još prepričava sinoćnja zabava.",
@@ -151,14 +154,14 @@
     },
     "fly": {
       "title": "Brži način: avionom",
-      "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Nizozemske se leti iz Amsterdama (Schiphol), Eindhovena i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odande leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova, inače ćete ostati bez bubrega. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
+      "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Nizozemske se leti iz Amsterdama (Schiphol) i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odande leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova: prtljagu rezervirajte odmah uz let (naknadno dodavanje je skuplje) i prijavite se za let unaprijed online, jer kod Ryanaira u zračnoj luci nema (besplatne) prijave na šalteru. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
       "searchTitle": "Pretraži letove (13.–17. svibnja)",
       "osijek": "I Osijek ima malu zračnu luku, otprilike 25 minuta od lokacije. Ima malo linija (npr. preko Münchena), pa slobodno provjerite, ali nemojte računati na to.",
       "osijekLink": "Zračna luka Osijek"
     },
     "car": {
       "title": "Najam automobila",
-      "text": "Najam automobila u Hrvatskoj vrlo je povoljan: u prosjeku 10 do 20 eura dnevno.",
+      "text": "Najam automobila u Hrvatskoj vrlo je povoljan: u prosjeku 10 do 20 eura dnevno. Ne osjećate se ugodno za volanom ili biste radije s nekim dijelili automobil? Javite nam u [obrascu za potvrdu dolaska](#rsvp).",
       "link": "Rent-a-car u Zračnoj luci Zagreb"
     },
     "routes": {
@@ -172,7 +175,8 @@
     },
     "stay": {
       "title": "Smještaj",
-      "intro": "Preporučujemo hotel ili apartman u Osijeku. Tri dobre mogućnosti:",
+      "intro": "Preporučujemo da rezervirate hotel ili apartman u Osijeku; u nastavku su tri dobra područja za potragu. Trebate li preporuke ili pomoć oko rezervacije? Javite nam u [obrascu za potvrdu dolaska](#rsvp).",
+      "reserved": "Rezervirali smo i nekoliko smještaja blizu lokacije. Njih bismo rado ponudili gostima kojima je blizina zaista važna, primjerice obiteljima s djecom ili gostima smanjene pokretljivosti.",
       "mapLink": "Pogledajte na karti",
       "options": {
         "tvrda": {
@@ -194,7 +198,7 @@
   "rsvp": {
     "eyebrow": "Najkasnije do 1. veljače 2027.",
     "title": "Potvrda dolaska",
-    "intro": "Javite nam najkasnije do 1. veljače 2027. dolazite li. Možete prijaviti sve s Vaše pozivnice odjednom, i djecu.",
+    "intro": "Javite nam najkasnije do 1. veljače 2027. dolazite li. Prijavite odjednom cijelu svoju grupu, dakle i pratnju i djecu ako dolaze s Vama.",
     "peopleLegend": "Tko dolazi?",
     "person": "Osoba {n}",
     "nameLabel": "Ime i prezime",
@@ -213,8 +217,29 @@
       "yes": "Da, naravno!",
       "no": "Nažalost ne"
     },
-    "stayLabel": "Želje ili pitanja o smještaju",
-    "stayHint": "Npr. ‘još tražimo nešto u Osijeku’ ili ‘sve smo sami organizirali’.",
+    "travel": {
+      "legend": "Kako planirate putovati između Zagreba i Osijeka?",
+      "car": "Automobilom",
+      "planeCar": "Avion + rent-a-car",
+      "public": "Javnim prijevozom",
+      "other": "Nešto drugo",
+      "advice": "Još ne znam, savjet bi mi dobro došao"
+    },
+    "rideshare": {
+      "legend": "Ako putujete automobilom, biste li dijelili vožnju s nekim? (Zabavnije je i jeftinije!)",
+      "yes": "Da, naravno, slobodno me kontaktirajte",
+      "no": "Radije ne / to mi ne odgovara"
+    },
+    "accommodation": {
+      "legend": "Jeste li već rezervirali smještaj?",
+      "booked": "Da (adresu upišite ispod)",
+      "self": "Još nisam, ali ne trebam pomoć",
+      "help": "Još nisam i trebam pomoć / zanima me jedan od rezerviranih smještaja",
+      "notNeeded": "Nije potrebno"
+    },
+    "stayLabel": "Adresa ili pitanja o smještaju",
+    "stayHint": "Npr. adresa na kojoj boravite ili oko čega Vam treba pomoć.",
+    "accessibilityLabel": "Imate li posebne potrebe vezane uz pristupačnost (osjetilne, tjelesne, pokretljivost ili nešto drugo) koje možemo uzeti u obzir?",
     "messageLabel": "Poruka za nas",
     "optional": "neobavezno",
     "submit": "Pošalji",
@@ -275,7 +300,7 @@
         "a": "Uživajte u piću, ali ne riskirajte vožnju. Uber i taksi u Osijeku lako su dostupni i povoljni. Auto po potrebi možete ostaviti na imanju i pokupiti ga sutradan."
       },
       "holiday": {
-        "q": "Spojiti s godišnjim odmorom?",
+        "q": "Želimo spojiti svadbu s odmorom u Hrvatskoj. Imate li savjete?",
         "a": "Odlično, to Vam svakako preporučujemo! Na primjer od 6. do 17. svibnja. Nekoliko savjeta:\n\n- **Zagreb**, glavni grad: povijesne zgrade, muzeji i lokalni restorani\n- **Nacionalni park Plitvička jezera**: prekrasne šetnje uz slapove, rijeke i litice\n- **Slunj/Rastoke**: prekrasno autentično mjestašce blizu Plitvica\n- **Zadar**, oko 3 sata vožnje od Zračne luke Zagreb: stari grad na moru s rimskim ostacima, poznatim morskim orguljama i zalascima sunca od kojih zastaje dah\n- otok **Krk**\n- kratko putovanje automobilom po **Istri**\n- **Pula** sa svojim rimskim amfiteatrom"
       }
     }
@@ -317,7 +342,7 @@
     "ogLocale": "bs_BA",
     "monthNames": ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "augusta", "septembra", "oktobra", "novembra", "decembra"],
     "meta": {
-      "title": "Dominique & Armin · 14.–16. maja 2027."
+      "title": "Armin & Dominique · 14.–16. maja 2027."
     },
     "a11y": {
       "menu": "Meni",
@@ -325,12 +350,17 @@
     },
     "welcome": {
       "title": "Pozdrav, draga porodico i prijatelji!",
-      "text": "Na ovoj stranici naći ćete sve praktične informacije o našem svadbenom slavlju. Vremenom ćemo dodavati nove informacije. Želite li biti u toku? Prijavite se za obavještenja putem e-maila i dobit ćete poruku pri svakom važnom ažuriranju stranice.",
-      "privacy": "Vašu e-mail adresu koristimo samo za novosti o svadbi. Odjava je moguća u svakom trenutku."
+      "text": "Na ovoj stranici naći ćete sve praktične informacije o našem svadbenom slavlju. Vremenom ćemo dodavati nove informacije, pa svratite s vremena na vrijeme ponovo."
     },
     "story": {
+      "met": {
+        "text": "Poznajemo se sa studija: oboje smo studirali biomedicinske nauke u Utrechtu. Kao mali ljudi od 18 godina već smo se sretali na predavanjima i brojnim studentskim aktivnostima, ali tek kad smo imali 21 godinu, stvarno smo primijetili jedno drugo. Zapravo smo bili cimeri prije nego što smo postali par: živjeli smo u istoj studentskoj kući s još osmero dragih ljudi."
+      },
+      "relationship": {
+        "text": "Prvog maja 2015. postali smo par i otada se već toliko toga desilo: putovanja po svijetu, festivali, studiranje u Australiji, zajednički život, udomljavanje mačke od 17 godina, putovanja automobilom, kupovina kuće, božićne tradicije, kućne zabave, udomljavanje dva mačića, završena trka s preprekama (Gymrace)… Puno se toga desi u više od 11 godina."
+      },
       "croatia": {
-        "text": "Armin je iz Hrvatske, rođen je u Osijeku. Majčina strana porodice je iz Bosne, iz okoline Sarajeva. Cijeli život svake godine dolazi u posjetu porodici. Slavlje ne održavamo ovdje samo da bismo Arminovoj porodici olakšali dolazak, nego i zato što je to savršena prilika da naši prijatelji upoznaju hrvatsku i bosansku kulturu. Jedinstven susret porodice i prijatelja."
+        "text": "Zašto svadba u Hrvatskoj? Armin je tamo rođen, u Osijeku. Majčina strana porodice je iz Bosne, iz okoline Sarajeva, a on cijeli život svake godine dolazi u posjetu porodici. Slavlje ne održavamo ovdje samo da bismo Arminovoj porodici olakšali dolazak, nego i zato što je to savršena prilika da našoj holandskoj porodici i prijateljima pokažemo hrvatsku i bosansku kulturu. Jedinstven susret porodice i prijatelja.\n\nAko možete, preporučujemo Vam da u Hrvatskoj ostanete duže od tri dana slavlja. Izdvojili smo nekoliko [mjesta koja možete posjetiti autom](#faq-holiday)."
       },
       "photos": {
         "hands": "Naše ruke, obje s vjereničkim prstenom"
@@ -356,14 +386,14 @@
     "travel": {
       "intro": "Svadba je kod Osijeka. Za mnoge goste iz Holandije to je dug put. Iz Holandije postoje dvije mogućnosti:",
       "fly": {
-        "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Holandije se leti iz Amsterdama (Schiphol), Eindhovena i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odatle leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova, inače ćete ostati bez bubrega. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
+        "text": "Najpraktičnije je letjeti do Zagreba, a može i do Budimpešte. Iz Holandije se leti iz Amsterdama (Schiphol) i Weezea. Weeze je odmah preko granice u Njemačkoj, blizu Arnhema. Odatle leti Ryanair, obično vrlo povoljno, ali pažljivo pročitajte sitna slova: prtljag rezervišite odmah uz let (naknadno dodavanje je skuplje) i prijavite se za let unaprijed online, jer kod Ryanaira na aerodromu nema (besplatne) prijave na šalteru. Parking i let iz Weezea često su jeftiniji od povratne karte iz Schiphola.",
         "searchTitle": "Pretraži letove (13.–17. maja)",
         "osijek": "I Osijek ima mali aerodrom, otprilike 25 minuta od lokacije. Ima malo linija (npr. preko Minhena), pa slobodno provjerite, ali nemojte računati na to.",
         "osijekLink": "Aerodrom Osijek"
       },
       "car": {
         "title": "Rent-a-car",
-        "text": "Iznajmljivanje automobila u Hrvatskoj je vrlo povoljno: u prosjeku 10 do 20 eura dnevno.",
+        "text": "Iznajmljivanje automobila u Hrvatskoj je vrlo povoljno: u prosjeku 10 do 20 eura dnevno. Ne osjećate se ugodno za volanom ili biste radije s nekim dijelili auto? Javite nam u [obrascu za potvrdu dolaska](#rsvp).",
         "link": "Rent-a-car na aerodromu Zagreb"
       },
       "routes": {
@@ -371,6 +401,8 @@
         "bud": "Aerodrom Budimpešta → Bilje"
       },
       "stay": {
+        "intro": "Preporučujemo da rezervišete hotel ili apartman u Osijeku; u nastavku su tri dobra područja za traženje. Trebate li preporuke ili pomoć oko rezervacije? Javite nam u [obrascu za potvrdu dolaska](#rsvp).",
+        "reserved": "Rezervisali smo i nekoliko smještaja blizu lokacije. Njih bismo rado ponudili gostima kojima je blizina zaista važna, naprimjer porodicama s djecom ili gostima sa smanjenom pokretljivošću.",
         "mapLink": "Pogledajte na mapi",
         "options": {
           "tvrda": {
@@ -384,7 +416,7 @@
     },
     "rsvp": {
       "eyebrow": "Najkasnije do 1. februara 2027.",
-      "intro": "Javite nam najkasnije do 1. februara 2027. da li dolazite. Možete prijaviti sve s Vaše pozivnice odjednom, i djecu.",
+      "intro": "Javite nam najkasnije do 1. februara 2027. da li dolazite. Prijavite odjednom cijelu svoju grupu, dakle i pratnju i djecu ako dolaze s Vama.",
       "peopleLegend": "Ko dolazi?",
       "dietLabel": "Posebna ishrana ili alergije",
       "day14": {
@@ -393,7 +425,14 @@
       "day15": {
         "legend": "Dolazite li u subotu, 15. maja?"
       },
-      "stayHint": "Npr. ‘još tražimo nešto u Osijeku’ ili ‘sve smo sami organizovali’.",
+      "travel": {
+        "public": "Javnim prevozom"
+      },
+      "accommodation": {
+        "legend": "Jeste li već rezervisali smještaj?",
+        "help": "Još nisam i trebam pomoć / zanima me jedan od rezervisanih smještaja"
+      },
+      "accessibilityLabel": "Imate li posebne potrebe u vezi s pristupačnošću (čulne, tjelesne, pokretljivost ili nešto drugo) koje možemo uzeti u obzir?",
       "error": "Nešto je pošlo po zlu. Pokušajte ponovo ili nam pošaljite poruku na WhatsApp.",
       "emailMissing": "[TODO: e-mail adresa za pitanja]"
     },

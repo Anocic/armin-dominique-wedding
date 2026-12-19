@@ -3,6 +3,8 @@
   "origin": "https://anocic.github.io",
   "pathPrefix": "/armin-dominique-wedding/",
   "couple": "Dominique & Armin",
+  "_titleCouple": "Name order used in page titles and link previews.",
+  "titleCouple": "Armin & Dominique",
   "monogram": "D & A",
   "mainDate": "2027-05-15",
   "timezoneOffset": "+02:00",
@@ -10,9 +12,6 @@
 
   "_sections": "Sections shown in the menu, in page order.",
   "sections": ["story", "program", "location", "travel", "rsvp", "faq", "contact"],
-
-  "_brevo": "Paste the URL of your Brevo hosted sign-up form here (Brevo > Contacts > Forms > Share > link). Empty = button shows a TODO.",
-  "brevoFormUrl": "",
 
   "_rsvp": "Google Form: see README > RSVP. formId is the long id in the form's public URL (…/forms/d/e/<formId>/viewform). Fields are the entry.<number> ids. contactEmail is shown to guests after they RSVP.",
   "rsvp": {
@@ -23,16 +22,30 @@
       "day14": "",
       "day15": "",
       "diets": "",
+      "travel": "",
+      "rideshare": "",
+      "accommodation": "",
       "stay": "",
+      "accessibility": "",
       "message": "",
       "language": ""
     }
   },
 
-  "storyPhotos": [
-    { "src": "assets/photos/before-we-knew.jpg", "caption": "beforeWeKnew" },
-    { "src": "assets/photos/wild-in-aus.jpg", "caption": "aus", "position": "50% 30%" },
-    { "src": "assets/photos/engagement-day.jpg", "caption": "hands" }
+  "_story": "Story chapters in page order. Text in i18n story.<id>, captions in story.photos. position = crop focus, wide = landscape photo.",
+  "story": [
+    { "id": "met", "photos": [
+      { "src": "assets/photos/before-we-knew.jpg", "caption": "beforeWeKnew", "position": "62% 50%" },
+      { "src": "assets/photos/gekkenhuis.jpg", "caption": "gekkenhuis", "wide": true }
+    ] },
+    { "id": "relationship", "photos": [
+      { "src": "assets/photos/wild-in-aus.jpg", "caption": "aus", "position": "50% 30%" },
+      { "src": "assets/photos/obi.jpg", "caption": "obi" }
+    ] },
+    { "id": "proposal", "photos": [
+      { "src": "assets/photos/engagement-day.jpg", "caption": "hands" }
+    ] },
+    { "id": "croatia", "photos": [] }
   ],
 
   "routes": [
@@ -47,7 +60,6 @@
     "routes": [
       { "from": "AMS", "fromName": "Schiphol", "to": "ZAG", "toName": "Zagreb" },
       { "from": "AMS", "fromName": "Schiphol", "to": "BUD", "toName": "Budapest" },
-      { "from": "EIN", "fromName": "Eindhoven", "to": "ZAG", "toName": "Zagreb" },
       { "from": "NRN", "fromName": "Weeze", "to": "ZAG", "toName": "Zagreb" }
     ]
   },
@@ -64,9 +76,7 @@
   "_contacts": "No phone numbers here (public repo). langs = which site languages this person is the contact for.",
   "contacts": [
     { "id": "dominique", "name": "Dominique", "role": "bride", "langs": ["nl"] },
-    { "id": "armin", "name": "Armin", "role": "groom", "langs": ["hr", "bs"] },
-    { "id": "local", "name": "", "role": "local", "langs": ["hr", "bs"] },
-    { "id": "english", "name": "", "role": "english", "langs": ["en"] }
+    { "id": "armin", "name": "Armin", "role": "groom", "langs": ["hr", "bs"] }
   ],
 
   "locations": {
@@ -104,7 +114,6 @@
         { "key": "ceremony", "time": "" },
         { "key": "drinks", "time": "" },
         { "key": "dinner", "time": "" },
-        { "key": "activities", "time": "" },
         { "key": "party", "time": "" },
         { "key": "end", "time": "" }
       ]

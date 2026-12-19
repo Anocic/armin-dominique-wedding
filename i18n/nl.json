@@ -6,7 +6,7 @@
   "country": "Kroatië",
 
   "meta": {
-    "title": "Dominique & Armin · 14–16 mei 2027",
+    "title": "Armin & Dominique · 14–16 mei 2027",
     "description": "Alles over ons bruiloftsfeest bij Osijek, Kroatië: programma, locatie, reizen en RSVP."
   },
 
@@ -45,10 +45,7 @@
 
   "welcome": {
     "title": "Hallo vrienden en familie!",
-    "text": "Op deze site vind je alle praktische informatie over ons bruiloftsfeest. Met de tijd komt er nieuwe informatie bij. Wil je op de hoogte blijven? Meld je dan aan voor de mail-update, dan krijg je een mailtje bij elke belangrijke update van de site.",
-    "button": "Hou me op de hoogte",
-    "privacy": "We gebruiken je e-mailadres alleen voor updates over de bruiloft. Afmelden kan altijd.",
-    "notReady": "[TODO: Brevo-aanmeldformulier koppelen]"
+    "text": "Op deze site vind je alle praktische informatie over ons bruiloftsfeest. Met de tijd komt er nieuwe informatie bij, dus kijk af en toe nog even terug."
   },
 
   "story": {
@@ -56,15 +53,19 @@
     "title": "Ons verhaal",
     "met": {
       "title": "Hoe we elkaar ontmoetten",
-      "text": "Poh, we kennen elkaar van de studie. Als kleine mensjes van 18 kwamen we elkaar al tegen, maar pas toen we 21 waren hadden we elkaar écht door."
+      "text": "We kennen elkaar van de universiteit: we studeerden allebei Biomedische Wetenschappen in Utrecht. Als kleine mensjes van 18 kwamen we elkaar al tegen bij colleges en tijdens allerlei studentenactiviteiten, maar pas toen we 21 waren hadden we elkaar écht door. We waren zelfs eerst huisgenoten voordat we iets kregen: we woonden in hetzelfde studentenhuis, samen met acht andere lieve mensen."
+    },
+    "relationship": {
+      "title": "Samen sinds 2015",
+      "text": "Op 1 mei 2015 kregen we verkering, en sindsdien is er al zoveel gebeurd: reizen, festivals, studeren in Australië, samenwonen, een kat van 17 adopteren, roadtrips, een huis kopen, kersttradities, huisfeestjes, twee kittens adopteren, een Gymrace uitlopen… Er gebeurt een hoop in ruim 11 jaar."
     },
     "proposal": {
       "title": "Het aanzoek",
-      "text": "Ergens boven op een klif in Portugal, omringd door vrienden."
+      "text": "Bij zonsondergang, hoog op een klif aan de kust van Portugal, omringd door vrienden. Het was een grote verrassing na een lange kroegentocht, en daarna is het flink gevierd."
     },
     "croatia": {
-      "title": "Waarom Kroatië?",
-      "text": "Armin komt uit Kroatië: hij is geboren in Osijek. Zijn moeders kant komt uit Bosnië, uit de regio rond Sarajevo. Zijn hele leven gaat hij al elk jaar terug om familie op te zoeken. We vieren het feest daar niet alleen om het Armins familie makkelijker te maken, maar ook omdat het de perfecte kans is om onze vrienden kennis te laten maken met de Kroatische en Bosnische cultuur. Een unieke samenkomst van familie en vrienden."
+      "title": "De Kroatische bruiloft",
+      "text": "Waarom vieren we de bruiloft in Kroatië? Armin is daar geboren, in Osijek. Zijn moeders kant van de familie komt uit Bosnië, uit de regio rond Sarajevo, en zijn hele leven gaat hij al elk jaar terug om familie op te zoeken. We vieren het daar niet alleen om het Armins familie makkelijker te maken, maar ook omdat het de perfecte kans is om onze Nederlandse familie en vrienden kennis te laten maken met de Kroatische en Bosnische cultuur. Een unieke samenkomst van familie en vrienden.\n\nAls het kan, raden we je aan om langer in Kroatië te blijven dan de drie dagen van het feest. We hebben een paar [leuke plekken om met de auto te bezoeken](#faq-holiday) op een rij gezet."
     },
     "message": {
       "title": "Nog één ding",
@@ -72,7 +73,9 @@
     },
     "photos": {
       "beforeWeKnew": "Een bizarre foto, jaren voordat we elkaar echt leerden kennen",
+      "gekkenhuis": "Kerstdiner met het Gekk'nhuis",
       "aus": "In Australië met twee gekke beesten en een kangoeroe",
+      "obi": "The one and only Obi",
       "hands": "Onze handen, allebei met een verlovingsring"
     }
   },
@@ -101,7 +104,7 @@
         "short": "Bruiloftsfeest",
         "name": "Het bruiloftsfeest",
         "tag": "Het grote feest",
-        "text": "Lekker eten, drankjes, activiteiten en een ceremonie waarin we elkaar onze geloftes geven. Het officiële gedeelte hebben we al bij de gemeente gedaan, dus dit keer geen trouwambtenaar: alleen wij, jullie en een groot feest.",
+        "text": "Lekker eten, drankjes en een ceremonie waarin we elkaar onze geloftes geven. Het officiële gedeelte hebben we al bij de gemeente gedaan, dus dit keer geen trouwambtenaar: alleen wij, jullie en een groot feest.",
         "place": "Drvena Bajka",
         "parking": "Gratis op het terrein (grind)",
         "items": {
@@ -115,7 +118,7 @@
         }
       },
       "day3": {
-        "short": "Pool party",
+        "short": "After bij het zwembad",
         "name": "Hangover Pool Party",
         "tag": "Voor de brakke mensen",
         "text": "Op het feestterrein staan twee huisjes en een zwembad. Wij blijven daar met de bridal party slapen. Vrienden zijn welkom om langs te komen: nakletsen, nagenieten, een drankje, barbecue en een duik in het zwembad.",
@@ -150,14 +153,14 @@
     },
     "fly": {
       "title": "De snelle manier: vliegen",
-      "text": "Vliegen naar Zagreb is het handigst, maar Budapest kan ook. Je kunt vliegen vanaf Schiphol, Eindhoven en Weeze. Weeze ligt net over de grens in Duitsland, vlak bij Arnhem. Vanaf daar vlieg je met Ryanair, meestal heel goedkoop, maar lees wel de kleine lettertjes, anders ben je een nier kwijt. Parkeren plus vliegen vanaf Weeze is vaak goedkoper dan een retourtje vanaf Schiphol.",
+      "text": "Vliegen naar Zagreb is het handigst, maar Budapest kan ook. Je kunt vliegen vanaf Schiphol en Weeze. Weeze ligt net over de grens in Duitsland, vlak bij Arnhem. Vanaf daar vlieg je met Ryanair, meestal heel goedkoop, maar lees wel de kleine lettertjes: boek je bagage meteen bij je vlucht (achteraf toevoegen is duurder) en check vooraf online in, want bij Ryanair kun je op het vliegveld niet (gratis) inchecken. Parkeren plus vliegen vanaf Weeze is vaak goedkoper dan een retourtje vanaf Schiphol.",
       "searchTitle": "Vluchten zoeken (13 t/m 17 mei)",
       "osijek": "Osijek heeft zelf ook een klein vliegveld, op zo'n 25 minuten van de locatie. Er zijn alleen weinig verbindingen (bijvoorbeeld via München), dus kijk gerust, maar reken er niet op.",
       "osijekLink": "Osijek Airport"
     },
     "car": {
       "title": "Huurauto",
-      "text": "Huurauto's zijn heel goedkoop in Kroatië: gemiddeld ben je 1 tot 2 tientjes per dag kwijt.",
+      "text": "Huurauto's zijn heel goedkoop in Kroatië: gemiddeld ben je 1 tot 2 tientjes per dag kwijt. Rijd je liever niet zelf, of wil je een auto delen met iemand? Laat het ons weten in het [RSVP-formulier](#rsvp).",
       "link": "Huurauto's op Zagreb Airport"
     },
     "routes": {
@@ -171,7 +174,8 @@
     },
     "stay": {
       "title": "Overnachten",
-      "intro": "We raden aan om in Osijek een hotel of appartement te huren. Drie goede opties:",
+      "intro": "We raden aan om in Osijek een hotel of appartement te boeken; hieronder drie goede plekken om te zoeken. Wil je tips of hulp bij het boeken? Laat het ons weten in het [RSVP-formulier](#rsvp).",
+      "reserved": "We hebben ook een paar plekken dicht bij de locatie gereserveerd. Die bieden we graag aan gasten die echt baat hebben bij een overnachting dichtbij, zoals gezinnen met kinderen of gasten die minder goed ter been zijn.",
       "mapLink": "Bekijk op de kaart",
       "options": {
         "tvrda": {
@@ -193,7 +197,7 @@
   "rsvp": {
     "eyebrow": "Uiterlijk 1 februari 2027",
     "title": "RSVP",
-    "intro": "Laat je ons uiterlijk 1 februari 2027 weten of je erbij bent? Je kunt iedereen van jouw uitnodiging in één keer aanmelden, kinderen ook.",
+    "intro": "Laat je ons uiterlijk 1 februari 2027 weten of je erbij bent? Meld in één keer je hele groep aan, dus indien van toepassing ook je +1 en kinderen.",
     "peopleLegend": "Wie komen er?",
     "person": "Persoon {n}",
     "nameLabel": "Naam",
@@ -212,8 +216,29 @@
       "yes": "Ja, natuurlijk!",
       "no": "Nee, helaas niet"
     },
-    "stayLabel": "Wensen of vragen over overnachten",
-    "stayHint": "Bijv. ‘we zoeken nog iets in Osijek’ of ‘we regelen het zelf’.",
+    "travel": {
+      "legend": "Hoe ben je van plan te reizen tussen Zagreb en Osijek?",
+      "car": "Met de auto",
+      "planeCar": "Vliegtuig + huurauto",
+      "public": "Openbaar vervoer",
+      "other": "Anders",
+      "advice": "Weet ik nog niet, ik wil graag wat advies"
+    },
+    "rideshare": {
+      "legend": "Reis je met de auto? Vind je het leuk om samen met iemand te rijden? (Gezelliger én goedkoper!)",
+      "yes": "Ja, leuk! Jullie mogen me daarover benaderen",
+      "no": "Liever niet / dat komt niet goed uit"
+    },
+    "accommodation": {
+      "legend": "Heb je je overnachting al geboekt?",
+      "booked": "Ja (vul hieronder het adres in)",
+      "self": "Nog niet, maar ik heb geen hulp nodig",
+      "help": "Nog niet, en ik wil graag hulp / ik heb interesse in een van de gereserveerde plekken",
+      "notNeeded": "Niet nodig"
+    },
+    "stayLabel": "Adres of vragen over overnachten",
+    "stayHint": "Bijv. het adres waar je verblijft, of waar je hulp bij wilt.",
+    "accessibilityLabel": "Heb je toegankelijkheidswensen (zintuiglijk, fysiek, mobiliteit of anders) waar we rekening mee kunnen houden?",
     "messageLabel": "Bericht voor ons",
     "optional": "optioneel",
     "submit": "Versturen",
@@ -274,7 +299,7 @@
         "a": "Geniet van de drankjes, maar neem geen risico met terugrijden. Uber en taxi's zijn in Osijek goed te krijgen en niet duur. Je auto kun je eventueel op het terrein laten staan en de volgende dag ophalen."
       },
       "holiday": {
-        "q": "Er een vakantie van maken?",
+        "q": "We willen er een vakantie in Kroatië van maken. Hebben jullie tips?",
         "a": "Geweldig, dat raden we echt aan! Bijvoorbeeld van donderdag 6 mei (Hemelvaartsdag) tot en met maandag 17 mei (Tweede Pinksterdag). Een paar tips:\n\n- **Zagreb**, de hoofdstad: historische gebouwen, musea en lokale restaurants\n- **Nationaal Park Plitvicemeren**: prachtige wandelingen langs watervallen, rivieren en kliffen\n- **Slunj/Rastoke**: een prachtig authentiek dorpje vlak bij Plitvice\n- **Zadar**, zo'n 3 uur rijden vanaf Zagreb Airport: een oude stad aan zee met Romeinse ruïnes, het beroemde zeeorgel en zonsondergangen waar je stil van wordt\n- het eiland **Krk**\n- een kleine roadtrip door **Istrië**\n- **Pula**, met zijn Romeinse amfitheater"
       }
     }

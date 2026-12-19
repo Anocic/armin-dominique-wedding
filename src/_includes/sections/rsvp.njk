@@ -58,10 +58,35 @@
         <label class="choice__option"><input type="radio" name="{{ f.day14 }}" value="maybe"> {{ r.day14.maybe }}</label>
       </fieldset>
 
+      <fieldset class="choice">
+        <legend>{{ r.travel.legend }} <span class="optional">({{ r.optional }})</span></legend>
+        {%- for opt in ["car", "planeCar", "public", "other", "advice"] %}
+        <label class="choice__option"><input type="radio" name="{{ f.travel }}" value="{{ opt }}"> {{ r.travel[opt] }}</label>
+        {%- endfor %}
+      </fieldset>
+
+      <fieldset class="choice">
+        <legend>{{ r.rideshare.legend }} <span class="optional">({{ r.optional }})</span></legend>
+        <label class="choice__option"><input type="radio" name="{{ f.rideshare }}" value="yes"> {{ r.rideshare.yes }}</label>
+        <label class="choice__option"><input type="radio" name="{{ f.rideshare }}" value="no"> {{ r.rideshare.no }}</label>
+      </fieldset>
+
+      <fieldset class="choice">
+        <legend>{{ r.accommodation.legend }} <span class="optional">({{ r.optional }})</span></legend>
+        {%- for opt in ["booked", "self", "help", "notNeeded"] %}
+        <label class="choice__option"><input type="radio" name="{{ f.accommodation }}" value="{{ opt }}"> {{ r.accommodation[opt] }}</label>
+        {%- endfor %}
+      </fieldset>
+
       <div class="field">
         <label for="rsvp-stay">{{ r.stayLabel }} <span class="optional">({{ r.optional }})</span></label>
         <p class="hint" id="rsvp-stay-hint">{{ r.stayHint }}</p>
         <textarea id="rsvp-stay" name="{{ f.stay }}" rows="2" aria-describedby="rsvp-stay-hint"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="rsvp-accessibility">{{ r.accessibilityLabel }} <span class="optional">({{ r.optional }})</span></label>
+        <textarea id="rsvp-accessibility" name="{{ f.accessibility }}" rows="2"></textarea>
       </div>
 
       <div class="field">

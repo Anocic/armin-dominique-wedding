@@ -56,7 +56,7 @@ Texts support a little markdown:
 | Change a FAQ answer | `faq.items.<id>.a` in the i18n files. Order: `site.json` → `faqOrder` |
 | Add a FAQ question | Add an item with `q` and `a` to each i18n file, add its id to `faqOrder` |
 | Change the hero photo | `site.json` → `heroPhoto`, alt text in `hero.photoAlt` |
-| Change story photos | `site.json` → `storyPhotos` (`position` controls the crop, e.g. `"50% 30%"`), captions in `story.photos` |
+| Change story photos | `site.json` → `story` (one entry per chapter with its photos; `position` controls the crop, e.g. `"50% 30%"`, `wide: true` keeps a landscape photo landscape), captions in `story.photos` |
 | Add a contact person | `site.json` → `contacts` (name, role, which languages); role label in `contact.roles` |
 | Show/hide a menu item | `site.json` → `sections` |
 
@@ -103,7 +103,11 @@ The site has its own styled, translated RSVP form that sends answers to a Google
    | Attending 14 May | Short answer | `yes` / `no` / `maybe` |
    | Attending 15 May | Short answer | `yes` / `no` |
    | Dietary needs | Paragraph | `Name: needs`, one line per person |
-   | Accommodation | Paragraph | free text |
+   | Travel Zagreb–Osijek | Short answer | `car` / `planeCar` / `public` / `other` / `advice` |
+   | Ride sharing | Short answer | `yes` / `no` |
+   | Accommodation booked | Short answer | `booked` / `self` / `help` / `notNeeded` |
+   | Accommodation address / questions | Paragraph | free text |
+   | Accessibility | Paragraph | free text |
    | Message | Paragraph | free text |
    | Language | Short answer | `nl` / `hr` / `bs` / `en` |
 
@@ -116,7 +120,9 @@ The site has its own styled, translated RSVP form that sends answers to a Google
      "formId": "1FAIpQL…",
      "contactEmail": "your-wedding-address@example.com",
      "fields": { "names": "entry.111", "day14": "entry.222", "day15": "entry.333",
-                 "diets": "entry.444", "stay": "entry.555", "message": "entry.666", "language": "entry.777" }
+                 "diets": "entry.444", "travel": "entry.555", "rideshare": "entry.556",
+                 "accommodation": "entry.557", "stay": "entry.558", "accessibility": "entry.559",
+                 "message": "entry.666", "language": "entry.777" }
    }
    ```
 6. In the form, *Responses* → *Link to Sheets*. Submit a test RSVP from the site and check the sheet.
@@ -127,16 +133,7 @@ The site has its own styled, translated RSVP form that sends answers to a Google
 
 ---
 
-## 5. Email updates (Brevo)
-
-1. Create a free account at <https://www.brevo.com>.
-2. *Contacts → Forms → Create a subscription form*. Enable double opt-in (required for GDPR) and translate the form and confirmation email texts.
-3. *Share* → copy the form's link and paste it into `site.json` → `brevoFormUrl`.
-4. The "Keep me posted" button in the welcome section appears automatically. To send an update: *Campaigns → Email* to that list.
-
----
-
-## 6. Privacy: what must never be in this repo
+## 5. Privacy: what must never be in this repo
 
 The repository is **public** and the site can be opened by anyone with the link (`noindex` only keeps it out of search engines). So:
 
@@ -147,7 +144,7 @@ The repository is **public** and the site can be opened by anyone with the link 
 
 ---
 
-## 7. Deploying
+## 6. Deploying
 
 Deployment is automatic: every push to `main` runs `.github/workflows/deploy.yml` (translation check → build → publish).
 
@@ -157,7 +154,7 @@ The site lives under `/armin-dominique-wedding/`. If you move to a custom domain
 
 ---
 
-## 8. Project structure
+## 7. Project structure
 
 ```
 i18n/                    all visible text (nl, en, hr-bs)

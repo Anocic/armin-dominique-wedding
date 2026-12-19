@@ -136,7 +136,15 @@
     });
   }
 
-  // 5. Gentle fade-in of cards (CSS skips this for prefers-reduced-motion).
+  // 5. Links to a FAQ item (e.g. #faq-holiday) open that question.
+  var openTarget = function () {
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && target.tagName === "DETAILS") target.open = true;
+  };
+  window.addEventListener("hashchange", openTarget);
+  openTarget();
+
+  // 6. Gentle fade-in of cards (CSS skips this for prefers-reduced-motion).
   var items = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {

@@ -63,6 +63,7 @@ https://www.google.com/maps/dir/?api=1&origin={{ r.origin | urlencode }}&destina
     <div class="stay">
       <h3 class="sub-title"><span class="icon" aria-hidden="true">{% include "icons/bed.svg" %}</span>{{ tr.stay.title }}</h3>
       <p class="section-intro">{{ tr.stay.intro | md | safe }}</p>
+      <p class="section-intro">{{ tr.stay.reserved | md | safe }}</p>
       <div class="cards cards--3">
         {%- for s in site.stays %}
         {%- set opt = tr.stay.options[s.id] %}
