@@ -583,30 +583,32 @@ input:focus-visible, textarea:focus-visible { outline: 3px solid var(--cherry); 
 .root-choose ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 
 /* ---------- botanical decorations (design/example-style-3.jpg) ----------
-   One corner branch (css/deco/branch.svg), mirrored per position. Purely decorative:
-   behind the content, no pointer events, smaller on phones. */
-.welcome-inner, .story, .travel { position: relative; }
+   Three corner branches in css/deco/, all drawn for the top-left corner and mirrored per
+   position: branch (long L shape), branch-trail (drooping willow), branch-fan (compact cluster).
+   Purely decorative: behind the content, no pointer events, smaller on phones.
+   The green band sections (programme, RSVP) stay plain. */
+.welcome-inner, .story, .location, .travel, .faq, .contact { position: relative; }
 .welcome-inner::before, .welcome-inner::after,
-.story::before, .travel::before {
+.story::before, .location::before, .travel::before, .faq::before, .contact::before {
   content: ""; position: absolute; pointer-events: none;
   width: var(--deco-size, 150px); aspect-ratio: 1;
-  background: url("deco/branch.svg") no-repeat center / contain;
+  background: no-repeat center / contain;
 }
-.story > .wrap, .travel > .wrap { position: relative; z-index: 1; }
+.story > .wrap, .location > .wrap, .travel > .wrap, .faq > .wrap, .contact > .wrap { position: relative; z-index: 1; }
 
-/* Welcome: thin frame with a branch in two opposite corners, like a card. */
-.welcome-inner {
-  width: calc(100% - 2 * var(--gutter)); padding: 3rem 1.75rem 2.5rem;
-  border: 1px solid rgb(135 131 68 / 0.45); border-radius: 2px;
-  --deco-size: 110px;
-}
-.welcome-inner::before { top: -14px; left: -14px; }
-.welcome-inner::after { bottom: -14px; right: -14px; transform: rotate(180deg); }
+/* Welcome: a branch in two opposite corners around the text. */
+.welcome-inner { width: calc(100% - 2 * var(--gutter)); padding: 3rem 1.75rem 2.5rem; --deco-size: 110px; }
+.welcome-inner::before { top: -14px; left: -14px; background-image: url("deco/branch.svg"); }
+.welcome-inner::after { bottom: -14px; right: -14px; transform: rotate(180deg); background-image: url("deco/branch-fan.svg"); }
 
-/* Sections: one faint branch in a corner, alternating sides. */
-.story, .travel { overflow: clip; --deco-size: clamp(130px, 20vw, 260px); }
-.story::before { top: 0; right: 0; transform: scaleX(-1); opacity: .55; }
-.travel::before { bottom: 0; left: 0; transform: scaleY(-1); opacity: .55; }
+/* Sections: one faint branch each, switching corners down the page. */
+.story, .location, .travel, .faq, .contact { overflow: clip; --deco-size: clamp(130px, 20vw, 260px); }
+.story::before, .location::before, .travel::before, .faq::before, .contact::before { opacity: .55; }
+.story::before    { top: 0; right: 0; transform: scaleX(-1); background-image: url("deco/branch-trail.svg"); }
+.location::before { top: 0; left: 0; background-image: url("deco/branch-fan.svg"); }
+.travel::before   { bottom: 0; right: 0; transform: rotate(180deg); background-image: url("deco/branch.svg"); }
+.faq::before      { top: 0; left: 0; background-image: url("deco/branch-trail.svg"); }
+.contact::before  { bottom: 0; right: 0; transform: rotate(180deg); background-image: url("deco/branch-fan.svg"); }
 
 @media (min-width: 48em) {
   .welcome-inner { padding: 3.25rem 3rem 2.75rem; --deco-size: 150px; }
