@@ -103,6 +103,7 @@ The site has its own styled, translated RSVP form that sends answers to a Google
    | Attending 14 May | Short answer | `yes` / `no` / `maybe` |
    | Attending 15 May | Short answer | `yes` / `no` |
    | Dietary needs | Paragraph | `Name: needs`, one line per person |
+   | Email addresses | Paragraph | `Name: email`, one line per person |
    | Travel Zagreb–Osijek | Short answer | `car` / `planeCar` / `public` / `other` / `advice` |
    | Ride sharing | Short answer | `yes` / `no` |
    | Accommodation booked | Short answer | `booked` / `self` / `help` / `notNeeded` |
@@ -120,7 +121,7 @@ The site has its own styled, translated RSVP form that sends answers to a Google
      "formId": "1FAIpQL…",
      "contactEmail": "your-wedding-address@example.com",
      "fields": { "names": "entry.111", "day14": "entry.222", "day15": "entry.333",
-                 "diets": "entry.444", "travel": "entry.555", "rideshare": "entry.556",
+                 "diets": "entry.444", "emails": "entry.445", "travel": "entry.555", "rideshare": "entry.556",
                  "accommodation": "entry.557", "stay": "entry.558", "accessibility": "entry.559",
                  "message": "entry.666", "language": "entry.777" }
    }

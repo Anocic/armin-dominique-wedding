@@ -53,19 +53,19 @@
     "title": "Ons verhaal",
     "met": {
       "title": "Hoe we elkaar ontmoetten",
-      "text": "We kennen elkaar van de universiteit: we studeerden allebei Biomedische Wetenschappen in Utrecht. Als kleine mensjes van 18 kwamen we elkaar al tegen bij colleges en tijdens allerlei studentenactiviteiten, maar pas toen we 21 waren hadden we elkaar écht door. We waren zelfs eerst huisgenoten voordat we iets kregen: we woonden in hetzelfde studentenhuis, samen met acht andere lieve mensen."
+      "text": "We kennen elkaar van de universiteit: we studeerden allebei Biomedische Wetenschappen in Utrecht. Als 18-jarigen kwamen we elkaar al tegen bij colleges en tijdens allerlei studentenactiviteiten, maar pas toen we 21 waren zagen we elkaar pas echt staan. We werden zelfs eerst huisgenoten voordat we iets kregen: we woonden in hetzelfde studentenhuis, samen met acht andere huisgenoten."
     },
     "relationship": {
       "title": "Samen sinds 2015",
-      "text": "Op 1 mei 2015 kregen we verkering, en sindsdien is er al zoveel gebeurd: reizen, festivals, studeren in Australië, samenwonen, een kat van 17 adopteren, roadtrips, een huis kopen, kersttradities, huisfeestjes, twee kittens adopteren, een Gymrace uitlopen… Er gebeurt een hoop in ruim 11 jaar."
+      "text": "Op 1 mei 2015 kregen we verkering, en sindsdien is er al veel gebeurd: reizen door Europa en Azië, muziekfestivals, studeren in Australië, samenwonen, Obi - een kat van 17 - adopteren, roadtrips, een huis kopen, kersttradities, huisfeestjes, twee kittens adopteren Miko & Renga, een Gymrace uitlopen… en natuurlijk een aanzoek en een bruiloft!"
     },
     "proposal": {
       "title": "Het aanzoek",
-      "text": "Bij zonsondergang, hoog op een klif aan de kust van Portugal, omringd door vrienden. Het was een grote verrassing na een lange kroegentocht, en daarna is het flink gevierd."
+      "text": "Bij zonsondergang, hoog op een klif aan de kust van Portugal, omringd door vrienden."
     },
     "croatia": {
       "title": "De Kroatische bruiloft",
-      "text": "Waarom vieren we de bruiloft in Kroatië? Armin is daar geboren, in Osijek. Zijn moeders kant van de familie komt uit Bosnië, uit de regio rond Sarajevo, en zijn hele leven gaat hij al elk jaar terug om familie op te zoeken. We vieren het daar niet alleen om het Armins familie makkelijker te maken, maar ook omdat het de perfecte kans is om onze Nederlandse familie en vrienden kennis te laten maken met de Kroatische en Bosnische cultuur. Een unieke samenkomst van familie en vrienden.\n\nAls het kan, raden we je aan om langer in Kroatië te blijven dan de drie dagen van het feest. We hebben een paar [leuke plekken om met de auto te bezoeken](#faq-holiday) op een rij gezet."
+      "text": "Waarom vieren we de bruiloft in Kroatië? Armin is daar geboren, in Osijek. En familie van zijn vaders kant woont in Kroatië. Zijn moeders kant van de familie komt uit Bosnië, uit de regio rond Sarajevo, en zijn hele leven gaat hij al elk jaar terug om familie op te zoeken. We vieren het daar niet alleen om het Armins familie makkelijker te maken, maar ook omdat het de perfecte kans is om onze Nederlandse familie en vrienden kennis te laten maken met de Kroatische en Bosnische cultuur. Een unieke samenkomst van familie en vrienden.\n\nAls het kan, raden we je aan om langer in Kroatië te blijven dan de drie dagen van het feest. We hebben een paar [leuke plekken om met de auto te bezoeken](#faq-holiday) op een rij gezet."
     },
     "message": {
       "title": "Nog één ding",
@@ -203,6 +203,7 @@
     "nameLabel": "Naam",
     "dietLabel": "Dieetwensen of allergieën",
     "dietPlaceholder": "Bijv. vegetarisch, geen noten",
+    "emailLabel": "E-mailadres",
     "addPerson": "Nog iemand toevoegen",
     "removePerson": "Verwijder persoon {n}",
     "day14": {
@@ -300,7 +301,7 @@
       },
       "holiday": {
         "q": "We willen er een vakantie in Kroatië van maken. Hebben jullie tips?",
-        "a": "Geweldig, dat raden we echt aan! Bijvoorbeeld van donderdag 6 mei (Hemelvaartsdag) tot en met maandag 17 mei (Tweede Pinksterdag). Een paar tips:\n\n- **Zagreb**, de hoofdstad: historische gebouwen, musea en lokale restaurants\n- **Nationaal Park Plitvicemeren**: prachtige wandelingen langs watervallen, rivieren en kliffen\n- **Slunj/Rastoke**: een prachtig authentiek dorpje vlak bij Plitvice\n- **Zadar**, zo'n 3 uur rijden vanaf Zagreb Airport: een oude stad aan zee met Romeinse ruïnes, het beroemde zeeorgel en zonsondergangen waar je stil van wordt\n- het eiland **Krk**\n- een kleine roadtrip door **Istrië**\n- **Pula**, met zijn Romeinse amfitheater"
+        "a": "Geweldig, dat raden we echt aan! Een paar tips:\n\n- **Zagreb**, de hoofdstad: historische gebouwen, musea en lokale restaurants\n- **Nationaal Park Plitvicemeren**: prachtige wandelingen langs watervallen, rivieren en kliffen\n- **Slunj/Rastoke**: een prachtig authentiek dorpje vlak bij Plitvice\n- **Zadar**, zo'n 3 uur rijden vanaf Zagreb Airport: een oude stad aan zee met Romeinse ruïnes, het beroemde zeeorgel en zonsondergangen waar je stil van wordt\n- het eiland **Krk**\n- een kleine roadtrip door **Istrië**\n- **Pula**, met zijn Romeinse amfitheater"
       }
     }
   },

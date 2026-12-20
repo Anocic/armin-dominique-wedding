@@ -103,17 +103,26 @@
       var error = form.querySelector("[data-error]");
       var label = submit.textContent;
 
-      // Combine all people into one "names" and one "diets" answer.
+      // Combine all people into one "names", one "diets" and one "emails" answer.
       var people = Array.prototype.map.call(list.querySelectorAll("[data-person]"), function (p) {
-        return { name: p.querySelector("[data-name]").value.trim(), diet: p.querySelector("[data-diet]").value.trim() };
+        var email = p.querySelector("[data-email]");
+        return {
+          name: p.querySelector("[data-name]").value.trim(),
+          diet: p.querySelector("[data-diet]").value.trim(),
+          email: email ? email.value.trim() : ""
+        };
       }).filter(function (p) { return p.name; });
 
       var data = new FormData(form);
       data.delete(fields.names);
       data.delete(fields.diets);
+      if (fields.emails) data.delete(fields.emails);
       data.append(fields.names, people.map(function (p) { return p.name; }).join("\n"));
       if (fields.diets) {
         data.append(fields.diets, people.map(function (p) { return p.name + ": " + (p.diet || "-"); }).join("\n"));
+      }
+      if (fields.emails) {
+        data.append(fields.emails, people.map(function (p) { return p.name + ": " + (p.email || "-"); }).join("\n"));
       }
 
       submit.disabled = true;

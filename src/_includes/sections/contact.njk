@@ -3,7 +3,6 @@
 <li class="card contact-card{% if isMine %} contact-card--mine{% endif %}">
   <h3>{% if c.name %}{{ c.name }}{% else %}{{ t.contact.nameTodo | md | safe }}{% endif %}</h3>
   <p class="contact-card__role">{{ t.contact.roles[c.role] | md | safe }}</p>
-  <p class="contact-card__langs"><span class="sr-only">{{ t.contact.languagesLabel }}: </span>{{ c.langs | langNames(languages) }}</p>
   {%- if c.name %}
   <p class="contact-card__channel"><span class="icon" aria-hidden="true">{% include "icons/chat.svg" %}</span>{{ t.contact.channel }}</p>
   {%- endif %}

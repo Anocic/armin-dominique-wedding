@@ -16,6 +16,12 @@
     <label for="p{{ n }}-diet">{{ r.dietLabel }} <span class="optional">({{ r.optional }})</span></label>
     <input id="p{{ n }}-diet" name="{{ f.diets }}" type="text" placeholder="{{ r.dietPlaceholder }}" data-diet>
   </div>
+  {%- if f.emails %}
+  <div class="field">
+    <label for="p{{ n }}-email">{{ r.emailLabel }} <span class="optional">({{ r.optional }})</span></label>
+    <input id="p{{ n }}-email" name="{{ f.emails }}" type="email" autocomplete="{{ 'email' if n == 1 else 'off' }}" data-email>
+  </div>
+  {%- endif %}
   <button type="button" class="link-btn" data-remove hidden>{{ r.removePerson | replace("{n}", n) }}</button>
 </div>
 {%- endmacro -%}

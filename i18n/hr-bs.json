@@ -204,6 +204,7 @@
     "nameLabel": "Ime i prezime",
     "dietLabel": "Posebna prehrana ili alergije",
     "dietPlaceholder": "npr. vegetarijanac, bez orašastih plodova",
+    "emailLabel": "E-mail adresa",
     "addPerson": "Dodaj još jednu osobu",
     "removePerson": "Ukloni osobu {n}",
     "day14": {

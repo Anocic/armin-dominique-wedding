@@ -53,15 +53,15 @@
     "title": "Our story",
     "met": {
       "title": "How we met",
-      "text": "We know each other from university: we both studied Biomedical Sciences in Utrecht. As little 18-year-olds we were already bumping into each other in class and at plenty of student activities, but it wasn't until we were 21 that we really noticed each other. In fact, we became roommates before we started dating: we lived in the same student house with eight other lovely people."
+      "text": "We know each other from university: we both studied Biomedical Sciences in Utrecht. As 18-year-olds we already met a couple of times during class and at plenty of student activities, but it wasn't until we were 21 that we really noticed each other. In fact, we became roommates before we started dating: we lived in the same student dorm with eight other people."
     },
     "relationship": {
       "title": "Together since 2015",
-      "text": "On 1 May 2015 we became a couple, and so much has happened since: travelling, festivals, studying in Australia, moving in together, adopting a 17-year-old cat, road trips, buying a house, Christmas traditions, house parties, adopting two kittens, finishing a Gymrace… A lot happens in 11+ years."
+      "text": "On 1 May 2015 we became a couple, and so much has happened since then: graduation,travelling in Europe and Asia, music festivals, studying in Australia, moving in together, adopting a 17-year-old cat named Obi, road trips, buying a house, Christmas traditions, house parties, adopting two kittens Miko & Renga, finishing a Gymrace… and of course a proposal and a wedding!"
     },
     "proposal": {
       "title": "The proposal",
-      "text": "At sunset, high up on a cliff on the coast of Portugal, surrounded by friends. It came as a big surprise after a long bar crawl, and we celebrated it big afterwards."
+      "text": "At sunset, high up on a cliff on the coast of Portugal, surrounded by friends."
     },
     "croatia": {
       "title": "The Croatian wedding",
@@ -83,7 +83,7 @@
   "program": {
     "title": "Programme",
     "intro": "Three days together, with the big party on Saturday.",
-    "note": "All times are local time (CEST). We'll share the exact programme and times soon.",
+    "note": "All times are local time (CEST). We'll share the exact programme and times closer to the event.",
     "timesSoon": "Times to follow",
     "mapLink": "Directions in Google Maps",
     "parkingLabel": "Parking",
@@ -92,7 +92,7 @@
         "short": "Drinks",
         "name": "Drinks at Grandma's",
         "tag": "Optional",
-        "text": "A relaxed kick-off at Armin's grandmother's place. Armin spent lots of time here as a kid on family visits, and now you get to see it for yourself. Catch up over a drink. No obligation: if you're already around, do come by! And Grandma? She'll love it.",
+        "text": "A relaxed kick-off at Armin's grandmother's place. Armin spent lots of time here as a kid on family visits, and now you get to see it for yourself. Catch up with friends or family over a drink. Or meet new people! No obligation: if you're already around, do come by! And Grandma? She'll love it.",
         "place": "At Armin's grandma's",
         "parking": "Limited, on unpaved ground",
         "items": {
@@ -104,7 +104,7 @@
         "short": "Wedding party",
         "name": "The wedding party",
         "tag": "The big party",
-        "text": "Good food, drinks and a ceremony where we exchange our vows. We already did the official part at the town hall, so no registrar this time: just us, you and a big party.",
+        "text": "Good food, drinks, music and a ceremony where we exchange our vows. We already did the official part at the town hall, so no registrar this time: just us, you and a big party.",
         "place": "Drvena Bajka",
         "parking": "Free on site (gravel)",
         "items": {
@@ -160,7 +160,7 @@
     },
     "car": {
       "title": "Car hire",
-      "text": "Hire cars are very cheap in Croatia: on average you'll pay 10 to 20 euros a day. Don't feel comfortable driving, or would you like to share a car with someone? Let us know in the [RSVP form](#rsvp).",
+      "text": "Rental cars are very cheap in Croatia: on average you'll pay 10 to 20 euros a day. Don't feel comfortable driving, or would you like to share a car with someone? Let us know in the [RSVP form](#rsvp).",
       "link": "Car hire at Zagreb Airport"
     },
     "routes": {
@@ -203,6 +203,7 @@
     "nameLabel": "Name",
     "dietLabel": "Dietary needs or allergies",
     "dietPlaceholder": "E.g. vegetarian, no nuts",
+    "emailLabel": "Email address",
     "addPerson": "Add someone else",
     "removePerson": "Remove person {n}",
     "day14": {
@@ -284,7 +285,7 @@
       },
       "gift": {
         "q": "Gift ideas",
-        "a": "The fact that you're travelling so far to celebrate with us is honestly the best gift. Still want to give something? We're saving up for our honeymoon in Mongolia, so a contribution to that is always welcome. [TODO: how to contribute]"
+        "a": "The fact that you're travelling so far to celebrate with us is honestly the best gift. Still want to give something? We're saving up for our honeymoon to Mongolia, so a contribution to that is always welcome. [TODO: how to contribute]"
       },
       "food": {
         "q": "Food and dietary needs",
@@ -300,7 +301,7 @@
       },
       "holiday": {
         "q": "We'd like to make a holiday of it. Any tips?",
-        "a": "Great idea, we really recommend it! For example from Thursday 6 May (Ascension Day) to Monday 17 May (Whit Monday). A few tips:\n\n- **Zagreb**, the capital: historic buildings, museums and local restaurants\n- **Plitvice Lakes National Park**: beautiful walks past waterfalls, rivers and cliffs\n- **Slunj/Rastoke**: a lovely authentic village close to Plitvice\n- **Zadar**, about a 3-hour drive from Zagreb Airport: an old town by the sea with Roman ruins, the famous Sea Organ and breathtaking sunsets\n- the island of **Krk**\n- a little road trip through **Istria**\n- **Pula**, with its Roman amphitheatre"
+        "a": "Great idea, we really recommend it! A few tips:\n\n- **Zagreb**, the capital: historic buildings, museums and local restaurants\n- **Plitvice Lakes National Park**: beautiful walks past waterfalls, rivers and cliffs\n- **Slunj/Rastoke**: a lovely authentic village close to Plitvice\n- **Zadar**, about a 3-hour drive from Zagreb Airport: an old town by the sea with Roman ruins, the famous Sea Organ and breathtaking sunsets\n- the island of **Krk**\n- a little road trip through **Istria**\n- which could include **Pula**, with its Roman amphitheatre"
       }
     }
   },
